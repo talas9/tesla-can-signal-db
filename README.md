@@ -116,12 +116,12 @@ this table does not imply that a DBC folder or CAN routing map exists for it.
 |---|---|---|
 | Model 3 | `Model3` | Firmware product name |
 | Model Y | `ModelY` | Firmware product name |
-| Model S | `Lychee` | Model/platform mapping in firmware 2021.12.4.9 |
-| Model X | `Tamarind` | Model/platform mapping in firmware 2021.12.4.9 |
+| Model S (2021+, Palladium) | `Lychee` | Model/platform mapping in firmware 2021.12.4.9; the 2021+ Model S/X are Tesla's "Palladium" generation, not the pre-2021 cars |
+| Model X (2021+, Palladium) | `Tamarind` | Model/platform mapping in firmware 2021.12.4.9; same Palladium generation as Lychee |
 | Model 3 (2024+ / Highland) | `Poppyseed` | Independent app mapping [1]; firmware enum includes `M3_POPPYSEED_2024` |
 | Model Y (2025+ / Juniper), Premium / Performance | `Bayberry` | Independent app mapping [2]; earlier Model X guess is not supported |
-| Unidentified | `GoldenSnitch` | Model/year unresolved; firmware 2026.26.6.5 groups it with the `3Y` platform |
-| Shared Model S/X refresh platform | `Palladium` / `P2` | Tesla bulletin covers Model S and Model X Palladium and lists a P2 diagnostic kit [3] |
+| Unidentified | `GoldenSnitch` | Model/year unresolved; firmware 2026.26.6.5 groups it with the `3Y` platform; reported to belong to the Model Y 2025+ family, unverified (whether it is the long three-row Model Y L is also unverified) |
+| Shared 2021+ Model S/X platform (the "refresh"/"Plaid" cars) | `Palladium` / `P2` | Tesla bulletin covers Model S and Model X Palladium and lists a P2 diagnostic kit [3] |
 | Diagnostic network namespace; vehicle model unresolved | `Coriander` | Firmware 2021.12.4.9 references it from both Lychee and Tamarind; not a direct vehicle-model translation |
 
 [1] [Poppyseed app rule](https://github.com/koenhendriks/tesla-model-extractor/blob/main/src/tesla_model_extractor/rules/poppyseed.yaml)
@@ -133,6 +133,8 @@ These are independent community mappings, not Tesla-official model declarations.
 
 [3] [Tesla service bulletin SB-22-40-003](https://service.tesla.com/docs/ServiceBulletins/External/SB/SB-22-40-003_Inspect_Plaid_Rear_Drive_Unit_Gearbox_Fluid.pdf),
 page 1, confirms Palladium terminology applies to both Model S and Model X.
+
+**Terminology.** `Palladium` is Tesla's own name for the 2021+ Model S/X generation. "Legacy" (pre-2021 Model S/X) and "Refresh"/"Plaid" (2021+) are labels used by this project and community tools, not Tesla identifiers. `Lychee` and `Tamarind` are therefore the Palladium Model S and Model X, not the legacy cars. `Coriander` is also the name of the Model S/X rear drive unit (config value `CorianderDual`); it is not a vehicle codename.
 
 `Highland` and `Juniper` are refresh aliases in the independent mappings;
 `Palladium`/`P2` describes a shared platform context, while `Coriander` has a
