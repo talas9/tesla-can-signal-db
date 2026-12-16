@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Touchscreen user interface computer (UI) CAN messages and signals — Tesla Model 3 2026.26.6.5"
-description: "Tesla Model 3 UI CAN bus messages and signals of the Touchscreen user interface computer (UI) for firmware 2026.26.6.5: 91 messages, 1733 signals with bit layout, scaling and value tables."
+description: "Tesla Model 3 UI CAN bus messages and signals of the Touchscreen user interface computer (UI) for firmware 2026.26.6.5: 91 messages, 1734 signals with bit layout, scaling and value tables."
 ---
 
 # Touchscreen user interface computer (UI) CAN messages and signals — Tesla Model 3 2026.26.6.5
@@ -87,7 +87,7 @@ API name / codename: `Model3`. Model3 gateway-map export; ETH includes messages 
 | [`UI_weatherDataService`](ch/ui/ui_weatherdataservice.md) | CH | 0x621 | 8 | 500 ms | 10 |
 | [`UI_airbagCutoffStatus`](eth/ui/ui_airbagcutoffstatus.md) | ETH | 0x3D3 | 1 | 500 ms | 2 |
 | [`UI_alertLog`](eth/ui/ui_alertlog.md) | ETH | 0x5F3 | 8 |  | 120 |
-| [`UI_alertMatrix1`](eth/ui/ui_alertmatrix1.md) | ETH | 0x123 | 8 | 1000 ms | 63 |
+| [`UI_alertMatrix1`](eth/ui/ui_alertmatrix1.md) | ETH | 0x123 | 8 | 1000 ms | 64 |
 | [`UI_alertMatrix2`](eth/ui/ui_alertmatrix2.md) | ETH | 0x124 | 8 | 1000 ms | 63 |
 | [`UI_alertMatrix3`](eth/ui/ui_alertmatrix3.md) | ETH | 0x125 | 8 | 1000 ms | 62 |
 | [`UI_alertMatrix4`](eth/ui/ui_alertmatrix4.md) | ETH | 0x126 | 8 | 1000 ms | 56 |

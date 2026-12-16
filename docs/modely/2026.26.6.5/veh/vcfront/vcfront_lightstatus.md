@@ -1,12 +1,12 @@
 ---
 layout: default
 title: "VCFRONT_lightStatus (0x3F6) — Front body controller, Tesla Model Y 2026.26.6.5 VEH CAN"
-description: "Front body controller message: light status. Tesla Model Y CAN bus message VCFRONT_lightStatus (0x3F6) of Front body controller, firmware 2026.26.6.5, 27 signals (VCFRONT_lowBeamLeftStatus, VCFRONT_lowBeamRightStatus, VCFRONT_highBeamLeftStatus, VCFRONT_highBeamRightStatus and 23 more). Bit layout, scaling, units and value tables."
+description: "Front body controller message: light status. Tesla Model Y CAN bus message VCFRONT_lightStatus (0x3F6) of Front body controller, firmware 2026.26.6.5, 34 signals (VCFRONT_lowBeamLeftStatus, VCFRONT_lowBeamRightStatus, VCFRONT_highBeamLeftStatus, VCFRONT_highBeamRightStatus and 30 more). Bit layout, scaling, units and value tables."
 ---
 
 # VCFRONT_lightStatus (0x3F6) — Front body controller, Tesla Model Y 2026.26.6.5 VEH CAN
 
-Front body controller message: light status; frame length observed on a vehicle bus. This page documents the 27 signals of VCFRONT_lightStatus as defined for Tesla Model Y firmware 2026.26.6.5 on the VEH bus.
+Front body controller message: light status; frame length observed on a vehicle bus. This page documents the 34 signals of VCFRONT_lightStatus as defined for Tesla Model Y firmware 2026.26.6.5 on the VEH bus.
 
 ## Message details
 
@@ -23,7 +23,7 @@ Front body controller message: light status; frame length observed on a vehicle 
 | Transmitter | VCFRONT |
 | Frame length | 8 bytes |
 | Cycle time | 1000 ms |
-| Signals | 27 |
+| Signals | 34 |
 
 ## Signals of VCFRONT_lightStatus
 
@@ -52,6 +52,13 @@ Tesla Model Y CAN bus signals in `VCFRONT_lightStatus`: start bit and length, by
 | `VC_rightHeadlampHealth` |  | Signal to report whether the right headlamp is powered and communicating | 33\|3 | little-endian | unsigned | 1 | 0 |  | 0 to 7 | 0 = `SMART_LIGHT_HEALTH_OFF`<br>1 = `SMART_LIGHT_HEALTH_WAIT`<br>2 = `SMART_LIGHT_HEALTH_TIMEOUT`<br>3 = `SMART_LIGHT_HEALTH_OK`<br>4 = `SMART_LIGHT_HEALTH_COMMS_OK_NO_LIGHT`<br>5 = `SMART_LIGHT_HEALTH_NOT_CONFIGURED`<br>6 = `SMART_LIGHT_HEALTH_UPDATING`<br>7 = `SMART_LIGHT_HEALTH_RESERVED` | validated |
 | `VC_leftHeadlampHealth` |  | Signal to report whether the left headlamp is powered and communicating | 36\|3 | little-endian | unsigned | 1 | 0 |  | 0 to 7 | 0 = `SMART_LIGHT_HEALTH_OFF`<br>1 = `SMART_LIGHT_HEALTH_WAIT`<br>2 = `SMART_LIGHT_HEALTH_TIMEOUT`<br>3 = `SMART_LIGHT_HEALTH_OK`<br>4 = `SMART_LIGHT_HEALTH_COMMS_OK_NO_LIGHT`<br>5 = `SMART_LIGHT_HEALTH_NOT_CONFIGURED`<br>6 = `SMART_LIGHT_HEALTH_UPDATING`<br>7 = `SMART_LIGHT_HEALTH_RESERVED` | validated |
 | `VCFRONT_lightStatusMuxIndex` | selector | Front body controller: light status mux index | 39\|3 | little-endian | unsigned | 1 | 0 |  | 0 to 7 | 0 = `HCM1_MIGRATION`<br>1 = `ADVANCED_LIGHTING` | plausible |
+| `VC_hcmrMigrationOTAStateWasActive` |  | Front body controller: hcmr migration OTA state was active | 57\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
+| `VC_hcmrMigrationOTAStateNotActive` |  | Front body controller: hcmr migration OTA state not active | 58\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
+| `VC_hcmrMigrationVehicleUpdateActive` |  | Front body controller: hcmr migration vehicle update active | 59\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
+| `VC_hcmrMigrationOnLVSupport` |  | Front body controller: hcmr migration on LV support | 60\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
+| `VC_hcmrMigrationMigrationNotStarted` |  | Front body controller: hcmr migration migration not started | 61\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
+| `VC_hcmrMigrationStallDetectionEnabled` |  | Front body controller: hcmr migration stall detection enabled | 62\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
+| `VC_hcmrMigrationWindowOpen` |  | Front body controller: hcmr migration window open | 63\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
 | `VCFRONT_isAdaptiveHighBeamAvailable` | page 1 | Indication that the conditions (country code, hardware config, etc.) are acceptable to use the advanced driving beam feature. | 42\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | validated |
 | `VCFRONT_isAdaptiveHighBeamFaulted` | page 1 | Detects if adaptive high beam functionality is unavailable or not operating as expected due to other dependencies. | 43\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | validated |
 | `VCFRONT_isBendLightingAvailable` | page 1 | Detects if region and hardware conditions currently allow operation of the bend lighting feature. | 44\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | validated |

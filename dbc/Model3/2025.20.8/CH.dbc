@@ -36,6 +36,10 @@ BS_:
 BU_: APP APS DAS EPAS3S ESP GTW IBST PARK RADC RCM RCM3 TPMS USM
 
 
+BO_ 1352 APB_info: 8 Vector__XXX
+ SG_ APB_infoIndex : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ APB_buildType : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+
 BO_ 1045 APP_backupDashCamStatus: 1 APP
  SG_ APP_backupDashCamFeedGood : 0|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ APP_backupDashCamFrameRate : 1|7@1+ (1,0) [0|127] "" Vector__XXX
@@ -2439,6 +2443,9 @@ CM_ BU_ RCM "Restraint control module";
 CM_ BU_ RCM3 "RCM3 ECU";
 CM_ BU_ TPMS "Tire pressure monitoring";
 CM_ BU_ USM "USM ECU";
+CM_ BO_ 1352 "Vector__XXX ECU message: info; frame length from the layout, not yet observed on a vehicle bus";
+CM_ SG_ 1352 APB_infoIndex "APB ECU: info index";
+CM_ SG_ 1352 APB_buildType "APB ECU: build type";
 CM_ BO_ 1045 "Driver assistance computer (primary) message: backup dash cam status; frame length from the layout, not yet observed on a vehicle bus";
 CM_ SG_ 1045 APP_backupDashCamFeedGood "Indicates if the backup dash cam stream is healthy.";
 CM_ SG_ 1045 APP_backupDashCamFrameRate "The backup dash cam frame rate.";
@@ -4705,6 +4712,9 @@ BA_ "ECU" BU_ RCM "RCM";
 BA_ "ECU" BU_ RCM3 "RCM3";
 BA_ "ECU" BU_ TPMS "TPMS";
 BA_ "ECU" BU_ USM "USM";
+BA_ "GenMsgCycleTime" BO_ 1352 0;
+BA_ "GenMsgSendType" BO_ 1352 8;
+BA_ "VFrameFormat" BO_ 1352 0;
 BA_ "GenMsgCycleTime" BO_ 1045 500;
 BA_ "GenMsgSendType" BO_ 1045 0;
 BA_ "VFrameFormat" BO_ 1045 0;
@@ -4966,6 +4976,8 @@ BA_ "VFrameFormat" BO_ 954 0;
 BA_ "GenMsgCycleTime" BO_ 807 1000;
 BA_ "GenMsgSendType" BO_ 807 0;
 BA_ "VFrameFormat" BO_ 807 0;
+BA_ "Confidence" SG_ 1352 APB_infoIndex 2;
+BA_ "Confidence" SG_ 1352 APB_buildType 2;
 BA_ "Confidence" SG_ 1045 APP_backupDashCamFeedGood 1;
 BA_ "Confidence" SG_ 1045 APP_backupDashCamFrameRate 1;
 BA_ "Confidence" SG_ 1020 APP_decisionTemperature 1;

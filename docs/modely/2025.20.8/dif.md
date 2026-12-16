@@ -1,18 +1,19 @@
 ---
 layout: default
 title: "Front drive inverter (DIF) CAN messages and signals — Tesla Model Y 2025.20.8"
-description: "Tesla Model Y DIF CAN bus messages and signals of the Front drive inverter (DIF) for firmware 2025.20.8: 16 messages, 853 signals with bit layout, scaling and value tables."
+description: "Tesla Model Y DIF CAN bus messages and signals of the Front drive inverter (DIF) for firmware 2025.20.8: 17 messages, 859 signals with bit layout, scaling and value tables."
 ---
 
 # Front drive inverter (DIF) CAN messages and signals — Tesla Model Y 2025.20.8
 
-All 16 messages of the Front drive inverter (DIF) documented for Tesla Model Y firmware 2025.20.8, across the buses that carry them.
+All 17 messages of the Front drive inverter (DIF) documented for Tesla Model Y firmware 2025.20.8, across the buses that carry them.
 
 API name / codename: `ModelY`. ModelY gateway-map export; ETH includes messages without known CAN routes; enum names do not establish coverage of every vehicle generation or hardware variant.
 
 | Message | Bus | Id | Length | Cycle | Signals |
 |---|---|---|---:|---:|---:|
 | [`DIF_power`](veh/dif/dif_power.md) | VEH | 0x2E5 | 8 | 1000 ms | 6 |
+| [`DIF_powerSlow`](veh/dif/dif_powerslow.md) | VEH | 0x2E9 | 8 |  | 6 |
 | [`DIF_thermalControl`](veh/dif/dif_thermalcontrol.md) | VEH | 0x557 | 5 | 1000 ms | 6 |
 | [`DIF_debug`](party/dif/dif_debug.md) | PARTY | 0x757 | 8 | 100 ms | 14 |
 | [`DIF_oilPump`](party/dif/dif_oilpump.md) | PARTY | 0x396 | 8 | 100 ms | 10 |

@@ -13,7 +13,7 @@ summed across vehicle models or buses. The export columns count the all-message
 
 | Firmware | Source messages | Source signal rows | Export messages | Export signals | Dropped source rows |
 |---|---:|---:|---:|---:|---:|
-| 2026.26.6.5 | 673 | 42,360 | 673 | 42,316 | 44 |
+| 2026.26.6.5 | 673 | 42,380 | 673 | 42,336 | 44 |
 | 2025.20.8 | 609 | 33,447 | 609 | 33,441 | 6 |
 
 The 2026 export drops six rows without a bit layout and 38 overlapping rows.

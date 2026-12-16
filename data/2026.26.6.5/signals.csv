@@ -6123,6 +6123,7 @@ CP_chgLimitMode,CP,CP_chargeStatus,0x13D,,,42,3,1,0,1,0,,Reports the reason the 
 CP_coldWeatherMode,CP,CP_status,0x210,,,33,1,1,0,1,0,,Indicates whether the charge port is in cold weather mode,,,"{""0"":""CP_COLD_WEATHER_NONE"",""1"":""CP_COLD_WEATHER_LATCH_MITIGATION""}"
 CP_componentId,CP,CP_info,0x53E,CP_infoIndex,10,48,16,1,0,1,0,,,0,65535,
 CP_coverClosed,CP,CP_loggingFast,0x75D,CP_loggingFastSelect,3,23,1,1,0,1,0,,,,,
+CP_coverClosed,CP,CP_status,0x210,,,63,1,1,0,1,0,,,0,1,
 CP_d190_backCoverCircuitIssue,CP,CP_alertMatrix,0x31E,CP_matrixIndex,3,13,1,1,0,1,0,,,,,
 CP_d191_latchConnectionIssue,CP,CP_alertMatrix,0x31E,CP_matrixIndex,3,14,1,1,0,1,0,,,,,
 CP_d192_couplerTempHigh,CP,CP_alertMatrix,0x31E,CP_matrixIndex,3,15,1,1,0,1,0,,,,,
@@ -15750,6 +15751,7 @@ IDB_a157_PMlocStateCounter,IDB,IDB_alertMatrix,0x3D7,IDB_matrixIndex,2,40,1,1,0,
 IDB_alertID,IDB,IDB_alertLog,0x5BE,,,0,8,1,0,1,0,,,,,
 IDB_alertState,IDB,IDB_alertLog,0x5BE,,,15,1,1,0,1,0,,,,,
 IDB_infoAssemblyID,IDB,IDB_info,0x33C,IDB_infoIndex,11,24,8,1,0,1,0,,,0,255,
+IDB_infoBuildType,IDB,IDB_info,0x33C,,,8,8,1,0,1,0,,,,,
 IDB_infoIndex,IDB,IDB_info,0x33C,,,0,8,1,0,1,0,,,,,
 IDB_infoPcbaID,IDB,IDB_info,0x33C,IDB_infoIndex,11,16,8,1,0,1,0,,,0,255,
 IDB_infoSubUsageID,IDB,IDB_info,0x33C,IDB_infoIndex,11,48,16,1,0,1,0,,,0,65535,
@@ -22252,6 +22254,7 @@ RCU_a066_ESPredundantBrakingStatusChecksum,RCU,RCU_alertMatrix,0x3E6,RCU_matrixI
 RCU_alertID,RCU,RCU_alertLog,0x5BF,,,0,7,1,0,1,0,,,,,
 RCU_alertState,RCU,RCU_alertLog,0x5BF,,,15,1,1,0,1,0,,,,,
 RCU_infoAssemblyID,RCU,RCU_info,0x33F,RCU_infoIndex,11,24,8,1,0,1,0,,,0,255,
+RCU_infoBuildType,RCU,RCU_info,0x33F,,,8,8,1,0,1,0,,,,,
 RCU_infoIndex,RCU,RCU_info,0x33F,,,0,8,1,0,1,0,,,,,
 RCU_infoPcbaID,RCU,RCU_info,0x33F,RCU_infoIndex,11,16,8,1,0,1,0,,,0,255,
 RCU_infoSubUsageID,RCU,RCU_info,0x33F,RCU_infoIndex,11,48,16,1,0,1,0,,,0,65535,
@@ -25250,6 +25253,7 @@ UI_a021_RearSeatbeltUnbuckled,UI Touchscreen,UI_alertMatrix1,0x123,,,20,1,1,0,1,
 UI_a022_ApeFusesEtc,UI Touchscreen,UI_alertMatrix1,0x123,,,21,1,1,0,1,0,,,,,
 UI_a023_CellInternetCheckFailed,UI Touchscreen,UI_alertMatrix1,0x123,,,22,1,1,0,1,0,,,,,
 UI_a024_WifiInternetCheckFailed,UI Touchscreen,UI_alertMatrix1,0x123,,,23,1,1,0,1,0,,,,,
+UI_a025_WifiOnlineCheckFailed,UI Touchscreen,UI_alertMatrix1,0x123,,,24,1,1,0,1,0,,,0,1,
 UI_a026_ModemResetLoopDetected,UI Touchscreen,UI_alertMatrix1,0x123,,,25,1,1,0,1,0,,,,,
 UI_a027_AutoSteerMIA,UI Touchscreen,UI_alertMatrix1,0x123,,,26,1,1,0,1,0,,,,,
 UI_a028_FrontTrunkPopupClosed,UI Touchscreen,UI_alertMatrix1,0x123,,,27,1,1,0,1,0,,,,,
@@ -33617,6 +33621,7 @@ VCFRONT_anyDoorOpen,VCFRONT Front body controller,VCFRONT_status,0x2E1,VCFRONT_s
 VCFRONT_anySWEFuseActive,VCFRONT Front body controller,VCFRONT_vehicleStatus,0x3A1,VCFRONT_vehicleStatusMuxIndex,1,40,1,1,0,1,0,,,,,
 VCFRONT_anyVehLoadShedActiveDBG,VCFRONT Front body controller,VCFRONT_partyDebug,0x104,,,22,1,1,0,1,0,,,,,
 VCFRONT_anyVehicleLoadShedActive,VCFRONT Front body controller,VCFRONT_systemStatus,0x545,VCFRONT_systemStatusMuxIndex,1,42,1,1,0,1,0,,,,,
+VCFRONT_approachLightingRequest,VCFRONT Front body controller,VCFRONT_lighting,0x3F5,,,25,1,1,0,1,0,,,0,1,
 VCFRONT_autopilot1Fault,VCFRONT Front body controller,VCFRONT_eFuseDebugStatus,0x2F1,VCFRONT_eFuseDebugStatusIndex,8,10,1,1,0,1,0,,Position from firmware; message assignment inferred.,,,
 VCFRONT_autopilot1State,VCFRONT Front body controller,VCFRONT_eFuseDebugStatus,0x2F1,VCFRONT_eFuseDebugStatusIndex,8,8,2,1,0,1,0,,Position from firmware; message assignment inferred.,,,"{""0"":""EFUSE_STATE_OFF"",""1"":""EFUSE_STATE_ON"",""2"":""EFUSE_STATE_LOCKED_OUT"",""3"":""EFUSE_STATE_SNA""}"
 VCFRONT_autopilot1Voltage,VCFRONT Front body controller,VCFRONT_eFuseDebugStatus,0x2F1,VCFRONT_eFuseDebugStatusIndex,8,27,16,1,0,0.1,0,V,Position from firmware; message assignment inferred.,0,6553.5,
@@ -33852,6 +33857,7 @@ VCFRONT_highBeamControlState,VCFRONT Front body controller,VCFRONT_lighting,0x3F
 VCFRONT_highBeamLatchingState,VCFRONT Front body controller,VCFRONT_lighting,0x3F5,,,42,2,1,0,1,0,,State of high beam latching,,,"{""0"":""LATCHING_STATE_SNA"",""1"":""LATCHING_STATE_UNLATCHED"",""2"":""LATCHING_STATE_LATCHING"",""3"":""LATCHING_STATE_LATCHED""}"
 VCFRONT_highBeamLeftStatus,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,4,2,1,0,1,0,,State of the left headlamp high beam light source,,,"{""0"":""LIGHT_OFF"",""1"":""LIGHT_ON"",""2"":""LIGHT_FAULT"",""3"":""LIGHT_SNA""}"
 VCFRONT_highBeamRightStatus,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,6,2,1,0,1,0,,State of the right headlamp high beam light source,,,"{""0"":""LIGHT_OFF"",""1"":""LIGHT_ON"",""2"":""LIGHT_FAULT"",""3"":""LIGHT_SNA""}"
+VCFRONT_highBeamSwitchActive,VCFRONT Front body controller,VCFRONT_lighting,0x3F5,,,58,1,1,0,1,0,,,0,1,
 VCFRONT_highSideDpResidual,VCFRONT Front body controller,VCFRONT_logging1Hz,0x381,VCFRONT_logging1HzIndex,18,40,7,1,1,0.1,0,bar,,-6,6,
 VCFRONT_homelinkCommStatus,VCFRONT Front body controller,VCFRONT_homelink,0x7E0,,,40,2,1,0,1,0,,Homelink communication status,,,"{""0"":""HOMELINK_COMM_STATUS_SNA"",""1"":""HOMELINK_COMM_STATUS_OFF"",""2"":""HOMELINK_COMM_STATUS_ON"",""3"":""HOMELINK_COMM_STATUS_FAULT""}"
 VCFRONT_homelinkRegionCode,VCFRONT Front body controller,VCFRONT_logging1Hz,0x381,VCFRONT_logging1HzIndex,5,5,4,1,0,1,0,,Homelink Region Code. Position from firmware; message assignment inferred.,,,"{""0"":""HOMELINK_REGION_CODE_UNKNOWN"",""1"":""HOMELINK_REGION_CODE_EUROPE"",""5"":""HOMELINK_REGION_CODE_AMERICAS"",""8"":""HOMELINK_REGION_CODE_REST_OF_WORLD"",""9"":""HOMELINK_REGION_CODE_CHINA""}"
@@ -34021,7 +34027,9 @@ VCFRONT_lowBeamLeftReadyForAiming,VCFRONT Front body controller,VCFRONT_lightSta
 VCFRONT_lowBeamLeftStatus,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,0,2,1,0,1,0,,State of the left headlamp low beam light source,,,"{""0"":""LIGHT_OFF"",""1"":""LIGHT_ON"",""2"":""LIGHT_FAULT"",""3"":""LIGHT_SNA""}"
 VCFRONT_lowBeamRightReadyForAiming,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,31,1,1,0,1,0,,,,,
 VCFRONT_lowBeamRightStatus,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,2,2,1,0,1,0,,State of the right headlamp low beam light source,,,"{""0"":""LIGHT_OFF"",""1"":""LIGHT_ON"",""2"":""LIGHT_FAULT"",""3"":""LIGHT_SNA""}"
+VCFRONT_lowBeamsCalibrated,VCFRONT Front body controller,VCFRONT_lighting,0x3F5,,,62,1,1,0,1,0,,,0,1,
 VCFRONT_lowBeamsOnForDRL,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,32,1,1,0,1,0,,Shows if the low beam light source is being used to fulfil the daytime running light function (for Canada),,,
+VCFRONT_lowBeamsOnForDRL,VCFRONT Front body controller,VCFRONT_lighting,0x3F5,,,61,1,1,0,1,0,,,0,1,
 VCFRONT_lowSideWattsLift,VCFRONT Front body controller,VCFRONT_logging1Hz,0x381,VCFRONT_logging1HzIndex,5,32,7,1,0,60,0,W,,0,7600,
 VCFRONT_matrixIndex,VCFRONT Front body controller,VCFRONT_alertMatrix,0x340,,,0,4,1,0,1,0,,,,,
 VCFRONT_maxBatInletCoolantTempAllowed,VCFRONT Front body controller,VCFRONT_logging1Hz,0x381,VCFRONT_logging1HzIndex,26,32,5,1,0,1,40,degC,,40,65,
@@ -34044,7 +34052,9 @@ VCFRONT_occupantCount,VCFRONT Front body controller,VCFRONT_status,0x2E1,VCFRONT
 VCFRONT_opportunisticDCRTestNeeded,VCFRONT Front body controller,VCFRONT_12VBatteryStatus,0x261,VCFRONT_12VBatteryStatusIndex,3,51,1,1,0,1,0,,,,,
 VCFRONT_ota12VSupportRequest,VCFRONT Front body controller,VCFRONT_vehicleStatus,0x3A1,VCFRONT_vehicleStatusMuxIndex,0,29,1,1,0,1,0,,,,,
 VCFRONT_parkLeftStatus,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,26,2,1,0,1,0,,State of the left position/park light source,,,"{""0"":""LIGHT_OFF"",""1"":""LIGHT_ON"",""2"":""LIGHT_FAULT"",""3"":""LIGHT_SNA""}"
+VCFRONT_parkLeftStatus,VCFRONT Front body controller,VCFRONT_lighting,0x3F5,,,54,2,1,0,1,0,,,0,3,"{""2"":""LIGHT_FAULT"",""0"":""LIGHT_OFF"",""1"":""LIGHT_ON"",""3"":""LIGHT_SNA""}"
 VCFRONT_parkRightStatus,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,28,2,1,0,1,0,,State of the right position/park light source,,,"{""0"":""LIGHT_OFF"",""1"":""LIGHT_ON"",""2"":""LIGHT_FAULT"",""3"":""LIGHT_SNA""}"
+VCFRONT_parkRightStatus,VCFRONT Front body controller,VCFRONT_lighting,0x3F5,,,56,2,1,0,1,0,,,0,3,"{""2"":""LIGHT_FAULT"",""0"":""LIGHT_OFF"",""1"":""LIGHT_ON"",""3"":""LIGHT_SNA""}"
 VCFRONT_passengerBuckleStatus,VCFRONT Front body controller,VCFRONT_status,0x2E1,VCFRONT_statusIndex,0,57,1,1,0,1,0,,State of the passenger's seat belt buckle,,,"{""0"":""UNBUCKLED"",""1"":""BUCKLED""}"
 VCFRONT_passengerPresent,VCFRONT Front body controller,VCFRONT_vehicleStatus,0x3A1,VCFRONT_vehicleStatusMuxIndex,0,8,1,1,0,1,0,,,,,
 VCFRONT_passengerUnbuckled,VCFRONT Front body controller,VCFRONT_vehicleStatus,0x3A1,VCFRONT_vehicleStatusMuxIndex,0,34,2,1,0,1,0,,,,,"{""0"":""CHIME_NONE"",""1"":""CHIME_OCCUPIED_AND_UNBUCKLED"",""2"":""CHIME_SNA""}"
@@ -34143,6 +34153,7 @@ VCFRONT_rightControllerCurrent,VCFRONT Front body controller,VCFRONT_eFuseDebugS
 VCFRONT_rightControllerFault,VCFRONT Front body controller,VCFRONT_eFuseDebugStatus,0x2F1,VCFRONT_eFuseDebugStatusIndex,0,10,1,1,0,1,0,,Position from firmware; message assignment inferred.,,,
 VCFRONT_rightControllerState,VCFRONT Front body controller,VCFRONT_eFuseDebugStatus,0x2F1,VCFRONT_eFuseDebugStatusIndex,0,8,2,1,0,1,0,,Position from firmware; message assignment inferred.,,,"{""0"":""EFUSE_STATE_OFF"",""1"":""EFUSE_STATE_ON"",""2"":""EFUSE_STATE_LOCKED_OUT"",""3"":""EFUSE_STATE_SNA""}"
 VCFRONT_rightControllerVoltage,VCFRONT Front body controller,VCFRONT_eFuseDebugStatus,0x2F1,VCFRONT_eFuseDebugStatusIndex,0,31,14,1,0,0.1,0,V,Voltage of the right vehicle controller circuit. Position from firmware; message assignment inferred.,0,1638.3,
+VCFRONT_seeYouHomeLightingReq,VCFRONT Front body controller,VCFRONT_lighting,0x3F5,,,26,1,1,0,1,0,,,0,1,
 VCFRONT_sensorsChecksum,VCFRONT Front body controller,VCFRONT_sensors,0x321,,,56,8,1,0,1,0,,,0,255,
 VCFRONT_sensorsCounter,VCFRONT Front body controller,VCFRONT_sensors,0x321,,,52,4,1,0,1,0,,,0,15,
 VCFRONT_sentryModeEnergyLossSinceCharge,VCFRONT Front body controller,VCFRONT_parkedEnergyLoss,0x3BD,VCFRONT_energyLossIndex,4,22,14,1,0,0.01,0,kWh,Energy loss due to sentry mode since last charge,0,163.83,
@@ -34151,6 +34162,7 @@ VCFRONT_shortedCellFaultCounter,VCFRONT Front body controller,VCFRONT_status,0x2
 VCFRONT_sideMarkersStatus,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,16,2,1,0,1,0,,State of the side marker / auxiliary park light sources (left and right are on a shared HSD),,,"{""0"":""LIGHT_OFF"",""1"":""LIGHT_ON"",""2"":""LIGHT_FAULT"",""3"":""LIGHT_SNA""}"
 VCFRONT_sideRepeaterLeftStatus,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,18,2,1,0,1,0,,State of the left side repeater light source,,,"{""0"":""LIGHT_OFF"",""1"":""LIGHT_ON"",""2"":""LIGHT_FAULT"",""3"":""LIGHT_SNA""}"
 VCFRONT_sideRepeaterRightStatus,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,20,2,1,0,1,0,,State of the right side repeater light source,,,"{""0"":""LIGHT_OFF"",""1"":""LIGHT_ON"",""2"":""LIGHT_FAULT"",""3"":""LIGHT_SNA""}"
+VCFRONT_simLatchingStalk,VCFRONT Front body controller,VCFRONT_lighting,0x3F5,,,59,2,1,0,1,0,,,0,3,"{""0"":""SIMULATED_LATCHING_STALK_IDLE"",""1"":""SIMULATED_LATCHING_STALK_LEFT"",""2"":""SIMULATED_LATCHING_STALK_RIGHT"",""3"":""SIMULATED_LATCHING_STALK_SNA""}"
 VCFRONT_sleepBypassCurrent,VCFRONT Front body controller,VCFRONT_eFuseDebugStatus,0x2F1,VCFRONT_eFuseDebugStatusIndex,10,26,16,1,0,0.1,0,A,,0,6553.5,
 VCFRONT_sleepBypassFault,VCFRONT Front body controller,VCFRONT_eFuseDebugStatus,0x2F1,VCFRONT_eFuseDebugStatusIndex,10,9,1,1,0,1,0,,,,,
 VCFRONT_sleepBypassState,VCFRONT Front body controller,VCFRONT_eFuseDebugStatus,0x2F1,VCFRONT_eFuseDebugStatusIndex,10,8,1,1,0,1,0,,State of the sleep bypass circuit,,,
@@ -36716,6 +36728,7 @@ VCRIGHT_3RowLeftBuckleStatus,VCRIGHT Right body controller,VCRIGHT_restraintStat
 VCRIGHT_3RowLeftOccupancyStatus,VCRIGHT Right body controller,VCRIGHT_restraintStatus,0x31A,,,16,2,1,0,1,0,,,,,"{""0"":""SEAT_UNOCCUPIED"",""1"":""SEAT_OCCUPIED"",""2"":""SEAT_OCCUPANCY_FAULTED"",""3"":""SEAT_NOT_CONFIGURED""}"
 VCRIGHT_3RowRightABStatus,VCRIGHT Right body controller,VCRIGHT_restraintStatus,0x31A,,,30,2,1,0,1,0,,Reports status of third row right airbag suppression,,,"{""0"":""AIRBAG_ALLOW"",""1"":""AIRBAG_SUPPRESS"",""2"":""AIRBAG_STATE_SNA""}"
 VCRIGHT_3RowRightBuckleStatus,VCRIGHT Right body controller,VCRIGHT_restraintStatus,0x31A,,,14,2,1,0,1,0,,,,,"{""0"":""SEAT_BELT_BUCKLE_STATUS_UNLATCHED"",""1"":""SEAT_BELT_BUCKLE_STATUS_LATCHED"",""2"":""SEAT_BELT_BUCKLE_STATUS_FAULTED"",""3"":""SEAT_BELT_BUCKLE_NOT_CONFIGURED""}"
+VCRIGHT_3RowRightBuckleSwitch,VCRIGHT Right body controller,VCRIGHT_switchStatus,0x3C3,,,62,2,1,0,1,0,,,,,
 VCRIGHT_3RowRightOccupancyStatus,VCRIGHT Right body controller,VCRIGHT_restraintStatus,0x31A,,,18,2,1,0,1,0,,,,,"{""0"":""SEAT_UNOCCUPIED"",""1"":""SEAT_OCCUPIED"",""2"":""SEAT_OCCUPANCY_FAULTED"",""3"":""SEAT_NOT_CONFIGURED""}"
 VCRIGHT_3RowSeatReclineAbsPosSwitchState,VCRIGHT Right body controller,VCRIGHT_seatStatus2,0x2E3,VCRIGHT_seatStatus2Index,15,53,2,1,0,1,0,,Reports status of 2R seat recline absolute position (comfort zone) switch,,,"{""0"":""SWITCH_SNA"",""1"":""SWITCH_OFF"",""2"":""SWITCH_ON"",""3"":""SWITCH_FAULT""}"
 VCRIGHT_3RowSeatReclineAdjustmentAllowed,VCRIGHT Right body controller,VCRIGHT_seatStatus2,0x2E3,VCRIGHT_seatStatus2Index,15,49,1,1,0,1,0,,Indicates whether adjustment requests are currently permitted for the rear seat recliner,,,
@@ -42309,6 +42322,13 @@ VC_hcmrFactoryOfOrigin,VC,VCFRONT_logging0point1Hz,0x709,VCFRONT_logging0point1H
 VC_hcmrHellaPartNumber,VC,VCFRONT_logging0point1Hz,0x709,VCFRONT_logging0point1HzIndex,27,9,32,1,0,1,0,-,Value of the Hella Part Number written into EEPROM in the right headlamp,0,4294967295,
 VC_hcmrHellaPartNumberStatus,VC,VCFRONT_logging0point1Hz,0x709,VCFRONT_logging0point1HzIndex,27,8,1,1,0,1,0,,,,,"{""0"":""OK"",""1"":""FAULT""}"
 VC_hcmrInfoIndex,VC,HCMR_info,0x7BC,,,0,4,1,0,1,0,,,,,
+VC_hcmrMigrationMigrationNotStarted,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,61,1,1,0,1,0,,,,,
+VC_hcmrMigrationOTAStateNotActive,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,58,1,1,0,1,0,,,,,
+VC_hcmrMigrationOTAStateWasActive,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,57,1,1,0,1,0,,,,,
+VC_hcmrMigrationOnLVSupport,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,60,1,1,0,1,0,,,,,
+VC_hcmrMigrationStallDetectionEnabled,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,62,1,1,0,1,0,,,,,
+VC_hcmrMigrationVehicleUpdateActive,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,59,1,1,0,1,0,,,,,
+VC_hcmrMigrationWindowOpen,VCFRONT Front body controller,VCFRONT_lightStatus,0x3F6,,,63,1,1,0,1,0,,,,,
 VC_hcmrRegionAndSide,VC,VCFRONT_logging0point1Hz,0x709,VCFRONT_logging0point1HzIndex,27,61,3,1,0,1,0,,Right headlamp EEPROM region and side,,,"{""0"":""HEADLAMP_REGION_AND_SIDE_SNA"",""1"":""HEADLAMP_REGION_AND_SIDE_SAE_LEFT"",""2"":""HEADLAMP_REGION_AND_SIDE_SAE_RIGHT"",""3"":""HEADLAMP_REGION_AND_SIDE_ECE_LHD_LEFT"",""4"":""HEADLAMP_REGION_AND_SIDE_ECE_LHD_RIGHT"",""5"":""HEADLAMP_REGION_AND_SIDE_ECE_RHD_LEFT"",""6"":""HEADLAMP_REGION_AND_SIDE_ECE_RHD_RIGHT""}"
 VC_hvStateRequest,VC,VCFRONT_LVPowerState,0x221,VCFRONT_LVPowerStateIndex,1,31,3,1,0,1,0,,Reports the request for the High Voltage (HV) system state.,,,"{""0"":""VC_HV_REQUEST_STATE_NONE"",""1"":""VC_HV_REQUEST_STATE_LV_SUPPORT_ONLY"",""2"":""VC_HV_REQUEST_STATE_HV_UP"",""7"":""VC_HV_REQUEST_STATE_RESERVED""}"
 VC_infoHCMLAppCRC,VC,VCFRONT_info,0x301,VCFRONT_infoIndex,16,32,32,1,0,1,0,,,,,

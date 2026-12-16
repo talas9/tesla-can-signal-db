@@ -64,6 +64,10 @@ BO_ 1383 ADSP_state: 8 GTW
  SG_ ADSP_requestFailoverSpeaker : 59|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ ADSP_microphoneDataState : 60|1@1+ (1,0) [0|1] "" Vector__XXX
 
+BO_ 1352 APB_info: 8 Vector__XXX
+ SG_ APB_infoIndex : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ APB_buildType : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+
 BO_ 600 APB_status: 8 APB
  SG_ APB_watchdogState : 0|3@1+ (1,0) [0|6] "" Vector__XXX
  SG_ APB_fusedState : 3|2@1+ (1,0) [0|2] "" Vector__XXX
@@ -5716,6 +5720,7 @@ BO_ 983 IDB_alertMatrix: 8 IDB
 
 BO_ 828 IDB_info: 8 IDB
  SG_ IDB_infoIndex M : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ IDB_infoBuildType : 8|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ IDB_infoPcbaID m11 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ IDB_infoAssemblyID m11 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ IDB_infoUsageID m11 : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
@@ -7837,6 +7842,7 @@ BO_ 998 RCU_alertMatrix: 8 RCU
 
 BO_ 831 RCU_info: 8 RCU
  SG_ RCU_infoIndex M : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ RCU_infoBuildType : 8|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ RCU_infoPcbaID m11 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ RCU_infoAssemblyID m11 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ RCU_infoUsageID m11 : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
@@ -9837,6 +9843,9 @@ CM_ SG_ 1383 ADSP_eCallSpeakerStatus "status of eCall speakers";
 CM_ SG_ 1383 ADSP_a2baLoadShedded "Audio amplifier: a2ba load shedded";
 CM_ SG_ 1383 ADSP_requestFailoverSpeaker "Reports requests for failover speaker for chimes.";
 CM_ SG_ 1383 ADSP_microphoneDataState "Audio amplifier: microphone data state";
+CM_ BO_ 1352 "Vector__XXX ECU message: info; frame length from the layout, not yet observed on a vehicle bus";
+CM_ SG_ 1352 APB_infoIndex "APB ECU: info index";
+CM_ SG_ 1352 APB_buildType "APB ECU: build type";
 CM_ BO_ 600 "APB ECU message: status; frame length from the layout, not yet observed on a vehicle bus";
 CM_ SG_ 600 APB_watchdogState "State of system watchdog on ParkerB; raw 7 = signal not available (SNA)";
 CM_ SG_ 600 APB_fusedState "APB ECU: fused state; raw 3 = signal not available (SNA)";
@@ -15417,6 +15426,7 @@ CM_ SG_ 983 IDB_a156_PMlocStateChecksum "IDB ECU: a156 p mloc state checksum";
 CM_ SG_ 983 IDB_a157_PMlocStateCounter "IDB ECU: a157 p mloc state counter";
 CM_ BO_ 828 "IDB ECU message: info; frame length from the layout, not yet observed on a vehicle bus";
 CM_ SG_ 828 IDB_infoIndex "IDB ECU: info index";
+CM_ SG_ 828 IDB_infoBuildType "IDB ECU: info build type";
 CM_ SG_ 828 IDB_infoPcbaID "IDB ECU: info pcba ID";
 CM_ SG_ 828 IDB_infoAssemblyID "IDB ECU: info assembly ID";
 CM_ SG_ 828 IDB_infoUsageID "IDB ECU: info usage ID";
@@ -17506,6 +17516,7 @@ CM_ SG_ 998 RCU_a065_ESPredundantBrakingStat "RCU ECU: a065 ES predundant brakin
 CM_ SG_ 998 RCU_a066_ESPredundantBrakingStat "RCU ECU: a066 ES predundant braking status checksum";
 CM_ BO_ 831 "RCU ECU message: info; frame length from the layout, not yet observed on a vehicle bus";
 CM_ SG_ 831 RCU_infoIndex "RCU ECU: info index";
+CM_ SG_ 831 RCU_infoBuildType "RCU ECU: info build type";
 CM_ SG_ 831 RCU_infoPcbaID "RCU ECU: info pcba ID";
 CM_ SG_ 831 RCU_infoAssemblyID "RCU ECU: info assembly ID";
 CM_ SG_ 831 RCU_infoUsageID "RCU ECU: info usage ID";
@@ -19318,6 +19329,9 @@ BA_ "ECU" BU_ USM "USM";
 BA_ "GenMsgCycleTime" BO_ 1383 200;
 BA_ "GenMsgSendType" BO_ 1383 0;
 BA_ "VFrameFormat" BO_ 1383 0;
+BA_ "GenMsgCycleTime" BO_ 1352 0;
+BA_ "GenMsgSendType" BO_ 1352 8;
+BA_ "VFrameFormat" BO_ 1352 0;
 BA_ "GenMsgCycleTime" BO_ 600 100;
 BA_ "GenMsgSendType" BO_ 600 0;
 BA_ "VFrameFormat" BO_ 600 0;
@@ -19800,6 +19814,8 @@ BA_ "Confidence" SG_ 1383 ADSP_eCallSpeakerStatus 1;
 BA_ "Confidence" SG_ 1383 ADSP_a2baLoadShedded 2;
 BA_ "Confidence" SG_ 1383 ADSP_requestFailoverSpeaker 1;
 BA_ "Confidence" SG_ 1383 ADSP_microphoneDataState 1;
+BA_ "Confidence" SG_ 1352 APB_infoIndex 2;
+BA_ "Confidence" SG_ 1352 APB_buildType 2;
 BA_ "Confidence" SG_ 600 APB_watchdogState 1;
 BA_ "GenSigSNA" SG_ 600 APB_watchdogState "7";
 BA_ "Confidence" SG_ 600 APB_fusedState 1;
@@ -26085,6 +26101,7 @@ BA_ "Confidence" SG_ 983 IDB_a155_PMlocStateDLC 2;
 BA_ "Confidence" SG_ 983 IDB_a156_PMlocStateChecksum 2;
 BA_ "Confidence" SG_ 983 IDB_a157_PMlocStateCounter 2;
 BA_ "Confidence" SG_ 828 IDB_infoIndex 1;
+BA_ "Confidence" SG_ 828 IDB_infoBuildType 2;
 BA_ "Confidence" SG_ 828 IDB_infoPcbaID 2;
 BA_ "Confidence" SG_ 828 IDB_infoAssemblyID 2;
 BA_ "Confidence" SG_ 828 IDB_infoUsageID 2;
@@ -28477,6 +28494,7 @@ BA_ "SystemSignalLongSymbol" SG_ 998 RCU_a065_ESPredundantBrakingStat "RCU_a065_
 BA_ "Confidence" SG_ 998 RCU_a066_ESPredundantBrakingStat 2;
 BA_ "SystemSignalLongSymbol" SG_ 998 RCU_a066_ESPredundantBrakingStat "RCU_a066_ESPredundantBrakingStatusChecksum";
 BA_ "Confidence" SG_ 831 RCU_infoIndex 1;
+BA_ "Confidence" SG_ 831 RCU_infoBuildType 2;
 BA_ "Confidence" SG_ 831 RCU_infoPcbaID 2;
 BA_ "Confidence" SG_ 831 RCU_infoAssemblyID 2;
 BA_ "Confidence" SG_ 831 RCU_infoUsageID 2;

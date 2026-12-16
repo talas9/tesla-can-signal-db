@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Charge port controller (CP) CAN messages and signals — Tesla Model 3 / Model Y (union) 2026.26.6.5"
-description: "Tesla Model 3 / Model Y (union) CP CAN bus messages and signals of the Charge port controller (CP) for firmware 2026.26.6.5: 13 messages, 691 signals with bit layout, scaling and value tables."
+description: "Tesla Model 3 / Model Y (union) CP CAN bus messages and signals of the Charge port controller (CP) for firmware 2026.26.6.5: 13 messages, 692 signals with bit layout, scaling and value tables."
 ---
 
 # Charge port controller (CP) CAN messages and signals — Tesla Model 3 / Model Y (union) 2026.26.6.5
@@ -22,7 +22,7 @@ API name / codename: `AllModels`. Combined Model3/ModelY dataset; ETH includes m
 | [`CP_IsoTpPipeToPncd`](veh/cp/cp_isotppipetopncd.md) | VEH | 0x6E7 | 8 |  | 1 |
 | [`CP_loggingFast`](veh/cp/cp_loggingfast.md) | VEH | 0x75D | 8 | 200 ms | 26 |
 | [`CP_loggingSlow`](veh/cp/cp_loggingslow.md) | VEH | 0x3DD | 8 | 1000 ms | 33 |
-| [`CP_status`](veh/cp/cp_status.md) | VEH | 0x25D | 8 | 100 ms | 26 |
+| [`CP_status`](veh/cp/cp_status.md) | VEH | 0x25D | 8 | 100 ms | 27 |
 | [`CP_thermalStatus`](veh/cp/cp_thermalstatus.md) | VEH | 0x37D | 8 | 1000 ms | 5 |
 | [`CP_udsResponse`](veh/cp/cp_udsresponse.md) | VEH | 0x61E | 8 |  | 1 |
 

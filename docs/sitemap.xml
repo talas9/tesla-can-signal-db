@@ -10,6 +10,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/bb.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/bms.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/cc.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/ch/apb/apb_info.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/ch/app/app_backupdashcamstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/ch/app/app_boardtemperatures.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/ch/app/app_cameralux.html</loc></url>
@@ -507,6 +508,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/party/pmr/pmr_mfgdata.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/party/rcm/rcm_collision.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/party/rcm/rcm_neardeploy.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/party/vcfront/vcfront_lvpowerstateparty.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/party/vcfront/vcfront_partydebug.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/pcs.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/plg.html</loc></url>
@@ -562,6 +564,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/veh/di/di_debug.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/veh/di/di_systempower.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/veh/dif/dif_power.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/veh/dif/dif_powerslow.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/veh/dif/dif_thermalcontrol.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/veh/dir/dir_debug.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/veh/dir/dir_oilpump.html</loc></url>
@@ -680,6 +683,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/veh/vcright/vcright_vehnm.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/veh/vcright/vcright_windowstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/veh/vcsec/vcsec_authentication.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/veh/vcsec/vcsec_authenticationwithmac.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/veh/vcsec/vcsec_bleendpointinfo.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/veh/vcsec/vcsec_childseatstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2025.20.8/veh/vcsec/vcsec_devicestatus.html</loc></url>
@@ -703,6 +707,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/bms.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/cc.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/ch/adsp/adsp_state.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/ch/apb/apb_info.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/ch/apb/apb_status.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/ch/app/app_alertlog.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/ch/app/app_backupdashcamstatus.html</loc></url>
@@ -999,6 +1004,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/party/rcm/rcm_neardeploy.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/party/vcbatt0/vcbatt0_info.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/party/vccc/vccc_info.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/party/vcfront/vcfront_lvpowerstateparty.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/party/vcfront/vcfront_partydebug.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/party/vcleft/vcleft_doorstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/party/vcleft/vcleft_epbmstatus.html</loc></url>
@@ -1123,6 +1129,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/veh/dif/dif_alertmatrix.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/veh/dif/dif_hvstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/veh/dif/dif_power.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/veh/dif/dif_powerslow.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/veh/dif/dif_temperature.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/veh/dif/dif_thermalcontrol.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/veh/dif/dif_udsresponse.html</loc></url>
@@ -1454,6 +1461,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/veh/vcsec/vcsec_alertlog.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/veh/vcsec/vcsec_alertmatrix.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/veh/vcsec/vcsec_authentication.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/veh/vcsec/vcsec_authenticationwithmac.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/veh/vcsec/vcsec_bleendpointinfo.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/veh/vcsec/vcsec_childseatstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/allmodels/2026.26.6.5/veh/vcsec/vcsec_debug100ms.html</loc></url>
@@ -1577,6 +1585,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/bb.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/bms.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/cc.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/ch/apb/apb_info.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/ch/app/app_backupdashcamstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/ch/app/app_boardtemperatures.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/ch/app/app_cameralux.html</loc></url>
@@ -2074,6 +2083,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/party/pmr/pmr_mfgdata.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/party/rcm/rcm_collision.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/party/rcm/rcm_neardeploy.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/party/vcfront/vcfront_lvpowerstateparty.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/party/vcfront/vcfront_partydebug.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/pcs.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/plg.html</loc></url>
@@ -2129,6 +2139,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/veh/di/di_debug.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/veh/di/di_systempower.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/veh/dif/dif_power.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/veh/dif/dif_powerslow.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/veh/dif/dif_thermalcontrol.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/veh/dir/dir_debug.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/veh/dir/dir_oilpump.html</loc></url>
@@ -2247,6 +2258,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/veh/vcright/vcright_vehnm.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/veh/vcright/vcright_windowstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/veh/vcsec/vcsec_authentication.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/veh/vcsec/vcsec_authenticationwithmac.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/veh/vcsec/vcsec_bleendpointinfo.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/veh/vcsec/vcsec_childseatstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2025.20.8/veh/vcsec/vcsec_devicestatus.html</loc></url>
@@ -2270,6 +2282,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/bms.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/cc.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/ch/adsp/adsp_state.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/ch/apb/apb_info.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/ch/apb/apb_status.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/ch/app/app_alertlog.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/ch/app/app_backupdashcamstatus.html</loc></url>
@@ -2575,6 +2588,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/party/rcm/rcm_neardeploy.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/party/vcbatt0/vcbatt0_info.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/party/vccc/vccc_info.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/party/vcfront/vcfront_lvpowerstateparty.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/party/vcfront/vcfront_partydebug.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/party/vcleft/vcleft_doorstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/party/vcleft/vcleft_epbmstatus.html</loc></url>
@@ -2699,6 +2713,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/veh/dif/dif_alertmatrix.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/veh/dif/dif_hvstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/veh/dif/dif_power.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/veh/dif/dif_powerslow.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/veh/dif/dif_temperature.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/veh/dif/dif_thermalcontrol.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/veh/dif/dif_udsresponse.html</loc></url>
@@ -3021,6 +3036,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/veh/vcsec/vcsec_alertlog.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/veh/vcsec/vcsec_alertmatrix.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/veh/vcsec/vcsec_authentication.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/veh/vcsec/vcsec_authenticationwithmac.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/veh/vcsec/vcsec_bleendpointinfo.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/veh/vcsec/vcsec_childseatstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/model3/2026.26.6.5/veh/vcsec/vcsec_debug100ms.html</loc></url>
@@ -3050,6 +3066,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/bb.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/bms.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/cc.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/ch/apb/apb_info.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/ch/app/app_backupdashcamstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/ch/app/app_boardtemperatures.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/ch/app/app_cameralux.html</loc></url>
@@ -3546,6 +3563,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/party/pmr/pmr_mfgdata.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/party/rcm/rcm_collision.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/party/rcm/rcm_neardeploy.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/party/vcfront/vcfront_lvpowerstateparty.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/party/vcfront/vcfront_partydebug.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/pcs.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/plg.html</loc></url>
@@ -3601,6 +3619,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/veh/di/di_debug.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/veh/di/di_systempower.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/veh/dif/dif_power.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/veh/dif/dif_powerslow.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/veh/dif/dif_thermalcontrol.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/veh/dir/dir_debug.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/veh/dir/dir_oilpump.html</loc></url>
@@ -3717,6 +3736,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/veh/vcright/vcright_vehnm.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/veh/vcright/vcright_windowstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/veh/vcsec/vcsec_authentication.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/veh/vcsec/vcsec_authenticationwithmac.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/veh/vcsec/vcsec_bleendpointinfo.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/veh/vcsec/vcsec_childseatstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2025.20.8/veh/vcsec/vcsec_devicestatus.html</loc></url>
@@ -3740,6 +3760,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/bms.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/cc.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/ch/adsp/adsp_state.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/ch/apb/apb_info.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/ch/apb/apb_status.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/ch/app/app_alertlog.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/ch/app/app_backupdashcamstatus.html</loc></url>
@@ -4039,6 +4060,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/party/rcm/rcm_neardeploy.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/party/vcbatt0/vcbatt0_info.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/party/vccc/vccc_info.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/party/vcfront/vcfront_lvpowerstateparty.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/party/vcfront/vcfront_partydebug.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/party/vcleft/vcleft_doorstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/party/vcleft/vcleft_epbmstatus.html</loc></url>
@@ -4161,6 +4183,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/veh/dif/dif_alertmatrix.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/veh/dif/dif_hvstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/veh/dif/dif_power.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/veh/dif/dif_powerslow.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/veh/dif/dif_temperature.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/veh/dif/dif_thermalcontrol.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/veh/dif/dif_udsresponse.html</loc></url>
@@ -4486,6 +4509,7 @@
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/veh/vcsec/vcsec_alertlog.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/veh/vcsec/vcsec_alertmatrix.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/veh/vcsec/vcsec_authentication.html</loc></url>
+<url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/veh/vcsec/vcsec_authenticationwithmac.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/veh/vcsec/vcsec_bleendpointinfo.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/veh/vcsec/vcsec_childseatstatus.html</loc></url>
 <url><loc>{{ site.url }}{{ site.baseurl }}/modely/2026.26.6.5/veh/vcsec/vcsec_debug100ms.html</loc></url>

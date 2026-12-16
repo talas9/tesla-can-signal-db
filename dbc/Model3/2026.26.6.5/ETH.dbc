@@ -3576,6 +3576,7 @@ BO_ 983 IDB_alertMatrix: 8 IDB
 
 BO_ 828 IDB_info: 8 IDB
  SG_ IDB_infoIndex M : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ IDB_infoBuildType : 8|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ IDB_infoPcbaID m11 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ IDB_infoAssemblyID m11 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ IDB_infoUsageID m11 : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
@@ -5484,6 +5485,7 @@ BO_ 998 RCU_alertMatrix: 8 RCU
 
 BO_ 831 RCU_info: 8 RCU
  SG_ RCU_infoIndex M : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ RCU_infoBuildType : 8|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ RCU_infoPcbaID m11 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ RCU_infoAssemblyID m11 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ RCU_infoUsageID m11 : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
@@ -6233,6 +6235,7 @@ BO_ 291 UI_alertMatrix1: 8 UI
  SG_ UI_a022_ApeFusesEtc : 21|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ UI_a023_CellInternetCheckFailed : 22|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ UI_a024_WifiInternetCheckFailed : 23|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ UI_a025_WifiOnlineCheckFailed : 24|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ UI_a026_ModemResetLoopDetected : 25|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ UI_a027_AutoSteerMIA : 26|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ UI_a028_FrontTrunkPopupClosed : 27|1@1+ (1,0) [0|1] "" Vector__XXX
@@ -11618,6 +11621,7 @@ CM_ SG_ 983 IDB_a156_PMlocStateChecksum "IDB ECU: a156 p mloc state checksum";
 CM_ SG_ 983 IDB_a157_PMlocStateCounter "IDB ECU: a157 p mloc state counter";
 CM_ BO_ 828 "IDB ECU message: info";
 CM_ SG_ 828 IDB_infoIndex "IDB ECU: info index";
+CM_ SG_ 828 IDB_infoBuildType "IDB ECU: info build type";
 CM_ SG_ 828 IDB_infoPcbaID "IDB ECU: info pcba ID";
 CM_ SG_ 828 IDB_infoAssemblyID "IDB ECU: info assembly ID";
 CM_ SG_ 828 IDB_infoUsageID "IDB ECU: info usage ID";
@@ -13515,6 +13519,7 @@ CM_ SG_ 998 RCU_a065_ESPredundantBrakingStat "RCU ECU: a065 ES predundant brakin
 CM_ SG_ 998 RCU_a066_ESPredundantBrakingStat "RCU ECU: a066 ES predundant braking status checksum";
 CM_ BO_ 831 "RCU ECU message: info";
 CM_ SG_ 831 RCU_infoIndex "RCU ECU: info index";
+CM_ SG_ 831 RCU_infoBuildType "RCU ECU: info build type";
 CM_ SG_ 831 RCU_infoPcbaID "RCU ECU: info pcba ID";
 CM_ SG_ 831 RCU_infoAssemblyID "RCU ECU: info assembly ID";
 CM_ SG_ 831 RCU_infoUsageID "RCU ECU: info usage ID";
@@ -14250,6 +14255,7 @@ CM_ SG_ 291 UI_a021_RearSeatbeltUnbuckled "Touchscreen user interface computer: 
 CM_ SG_ 291 UI_a022_ApeFusesEtc "Touchscreen user interface computer: a022 ape fuses etc";
 CM_ SG_ 291 UI_a023_CellInternetCheckFailed "Touchscreen user interface computer: a023 cell internet check failed";
 CM_ SG_ 291 UI_a024_WifiInternetCheckFailed "Touchscreen user interface computer: a024 wifi internet check failed";
+CM_ SG_ 291 UI_a025_WifiOnlineCheckFailed "Touchscreen user interface computer: a025 wifi online check failed";
 CM_ SG_ 291 UI_a026_ModemResetLoopDetected "Touchscreen user interface computer: a026 modem reset loop detected";
 CM_ SG_ 291 UI_a027_AutoSteerMIA "Touchscreen user interface computer: a027 auto steer MIA";
 CM_ SG_ 291 UI_a028_FrontTrunkPopupClosed "Touchscreen user interface computer: a028 front trunk popup closed";
@@ -20308,6 +20314,7 @@ BA_ "Confidence" SG_ 983 IDB_a155_PMlocStateDLC 2;
 BA_ "Confidence" SG_ 983 IDB_a156_PMlocStateChecksum 2;
 BA_ "Confidence" SG_ 983 IDB_a157_PMlocStateCounter 2;
 BA_ "Confidence" SG_ 828 IDB_infoIndex 1;
+BA_ "Confidence" SG_ 828 IDB_infoBuildType 2;
 BA_ "Confidence" SG_ 828 IDB_infoPcbaID 2;
 BA_ "Confidence" SG_ 828 IDB_infoAssemblyID 2;
 BA_ "Confidence" SG_ 828 IDB_infoUsageID 2;
@@ -22415,6 +22422,7 @@ BA_ "SystemSignalLongSymbol" SG_ 998 RCU_a065_ESPredundantBrakingStat "RCU_a065_
 BA_ "Confidence" SG_ 998 RCU_a066_ESPredundantBrakingStat 2;
 BA_ "SystemSignalLongSymbol" SG_ 998 RCU_a066_ESPredundantBrakingStat "RCU_a066_ESPredundantBrakingStatusChecksum";
 BA_ "Confidence" SG_ 831 RCU_infoIndex 1;
+BA_ "Confidence" SG_ 831 RCU_infoBuildType 2;
 BA_ "Confidence" SG_ 831 RCU_infoPcbaID 2;
 BA_ "Confidence" SG_ 831 RCU_infoAssemblyID 2;
 BA_ "Confidence" SG_ 831 RCU_infoUsageID 2;
@@ -23163,6 +23171,7 @@ BA_ "Confidence" SG_ 291 UI_a021_RearSeatbeltUnbuckled 2;
 BA_ "Confidence" SG_ 291 UI_a022_ApeFusesEtc 2;
 BA_ "Confidence" SG_ 291 UI_a023_CellInternetCheckFailed 2;
 BA_ "Confidence" SG_ 291 UI_a024_WifiInternetCheckFailed 2;
+BA_ "Confidence" SG_ 291 UI_a025_WifiOnlineCheckFailed 2;
 BA_ "Confidence" SG_ 291 UI_a026_ModemResetLoopDetected 2;
 BA_ "Confidence" SG_ 291 UI_a027_AutoSteerMIA 2;
 BA_ "Confidence" SG_ 291 UI_a028_FrontTrunkPopupClosed 2;

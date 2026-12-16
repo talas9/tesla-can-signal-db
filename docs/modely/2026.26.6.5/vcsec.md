@@ -1,12 +1,12 @@
 ---
 layout: default
 title: "Vehicle security controller (VCSEC) CAN messages and signals — Tesla Model Y 2026.26.6.5"
-description: "Tesla Model Y VCSEC CAN bus messages and signals of the Vehicle security controller (VCSEC) for firmware 2026.26.6.5: 21 messages, 1542 signals with bit layout, scaling and value tables."
+description: "Tesla Model Y VCSEC CAN bus messages and signals of the Vehicle security controller (VCSEC) for firmware 2026.26.6.5: 22 messages, 1543 signals with bit layout, scaling and value tables."
 ---
 
 # Vehicle security controller (VCSEC) CAN messages and signals — Tesla Model Y 2026.26.6.5
 
-All 21 messages of the Vehicle security controller (VCSEC) documented for Tesla Model Y firmware 2026.26.6.5, across the buses that carry them.
+All 22 messages of the Vehicle security controller (VCSEC) documented for Tesla Model Y firmware 2026.26.6.5, across the buses that carry them.
 
 API name / codename: `ModelY`. ModelY gateway-map export; ETH includes messages without known CAN routes; enum names do not establish coverage of every vehicle generation or hardware variant.
 
@@ -16,6 +16,7 @@ API name / codename: `ModelY`. ModelY gateway-map export; ETH includes messages 
 | [`VCSEC_alertLog`](veh/vcsec/vcsec_alertlog.md) | VEH | 0x530 | 8 |  | 437 |
 | [`VCSEC_alertMatrix`](veh/vcsec/vcsec_alertmatrix.md) | VEH | 0x3F9 | 8 | 100 ms | 314 |
 | [`VCSEC_authentication`](veh/vcsec/vcsec_authentication.md) | VEH | 0x339 | 8 | 100 ms | 30 |
+| [`VCSEC_authenticationWithMac`](veh/vcsec/vcsec_authenticationwithmac.md) | VEH | 0x4B7 | 8 |  | 1 |
 | [`VCSEC_BLEEndpointInfo`](veh/vcsec/vcsec_bleendpointinfo.md) | VEH | 0x3C9 | 8 | 1000 ms | 93 |
 | [`VCSEC_ChildSeatStatus`](veh/vcsec/vcsec_childseatstatus.md) | VEH | 0x25F | 8 | 500 ms | 21 |
 | [`VCSEC_debug100ms`](veh/vcsec/vcsec_debug100ms.md) | VEH | 0x719 | 8 | 50 ms | 50 |

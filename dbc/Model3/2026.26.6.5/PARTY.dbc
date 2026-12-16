@@ -862,6 +862,9 @@ BO_ 1994 VCCC_info: 8 VCCC
  SG_ VCCC_infoBootUdsProtoVersion m20 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ VCCC_infoBootCrc m20 : 24|32@1+ (1,0) [0|4294967295] "" Vector__XXX
 
+BO_ 993 VCFRONT_LVPowerStateParty: 8 Vector__XXX
+ SG_ VCFRONT_vehiclePowerStatePTY : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+
 BO_ 260 VCFRONT_partyDebug: 7 VCFRONT
  SG_ VCFRONT_vcleftHighPower : 0|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ VCFRONT_vcrightHighPower : 1|1@1+ (1,0) [0|1] "" Vector__XXX
@@ -1851,6 +1854,8 @@ CM_ SG_ 1994 VCCC_infoAppGitHash "VCCC ECU: info app git hash";
 CM_ SG_ 1994 VCCC_infoBootGitHash "VCCC ECU: info boot git hash";
 CM_ SG_ 1994 VCCC_infoBootUdsProtoVersion "VCCC ECU: info boot uds proto version";
 CM_ SG_ 1994 VCCC_infoBootCrc "VCCC ECU: info boot crc";
+CM_ BO_ 993 "Vector__XXX ECU message: LV power state party; frame length from the layout, not yet observed on a vehicle bus";
+CM_ SG_ 993 VCFRONT_vehiclePowerStatePTY "Front body controller: vehicle power state PTY";
 CM_ BO_ 260 "Front body controller message: party debug; frame length from the layout, not yet observed on a vehicle bus";
 CM_ SG_ 260 VCFRONT_vcleftHighPower "Front body controller: vcleft high power";
 CM_ SG_ 260 VCFRONT_vcrightHighPower "Front body controller: vcright high power";
@@ -2161,6 +2166,9 @@ BA_ "VFrameFormat" BO_ 1618 0;
 BA_ "GenMsgCycleTime" BO_ 1994 1000;
 BA_ "GenMsgSendType" BO_ 1994 0;
 BA_ "VFrameFormat" BO_ 1994 0;
+BA_ "GenMsgCycleTime" BO_ 993 0;
+BA_ "GenMsgSendType" BO_ 993 8;
+BA_ "VFrameFormat" BO_ 993 0;
 BA_ "GenMsgCycleTime" BO_ 260 100;
 BA_ "GenMsgSendType" BO_ 260 0;
 BA_ "VFrameFormat" BO_ 260 0;
@@ -3044,6 +3052,7 @@ BA_ "Confidence" SG_ 1994 VCCC_infoAppGitHash 2;
 BA_ "Confidence" SG_ 1994 VCCC_infoBootGitHash 2;
 BA_ "Confidence" SG_ 1994 VCCC_infoBootUdsProtoVersion 2;
 BA_ "Confidence" SG_ 1994 VCCC_infoBootCrc 2;
+BA_ "Confidence" SG_ 993 VCFRONT_vehiclePowerStatePTY 2;
 BA_ "Confidence" SG_ 260 VCFRONT_vcleftHighPower 2;
 BA_ "Confidence" SG_ 260 VCFRONT_vcrightHighPower 2;
 BA_ "Confidence" SG_ 260 VCFRONT_uiHighPower 2;

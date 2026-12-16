@@ -315,6 +315,9 @@ BO_ 289 RCM_nearDeploy: 4 RCM
  SG_ RCM_nearDeployRollover : 20|2@1+ (1,0) [0|2] "" Vector__XXX
  SG_ RCM_crashAlgoWakeup : 22|2@1+ (1,0) [0|2] "" Vector__XXX
 
+BO_ 993 VCFRONT_LVPowerStateParty: 8 Vector__XXX
+ SG_ VCFRONT_vehiclePowerStatePTY : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+
 BO_ 260 VCFRONT_partyDebug: 7 VCFRONT
  SG_ VCFRONT_vcleftHighPower : 0|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ VCFRONT_vcrightHighPower : 1|1@1+ (1,0) [0|1] "" Vector__XXX
@@ -629,6 +632,8 @@ CM_ SG_ 289 RCM_nearDeployLeft "Indicates that a left side near deploy event has
 CM_ SG_ 289 RCM_nearDeployFront "Indicates that a frontal near deploy event has occurred. No airbags have been deployed; raw 3 = signal not available (SNA)";
 CM_ SG_ 289 RCM_nearDeployRollover "Indicates that a roll over near deploy event has occurred. No airbags have been deployed; raw 3 = signal not available (SNA)";
 CM_ SG_ 289 RCM_crashAlgoWakeup "Crash Algorithm Wakeup status; raw 3 = signal not available (SNA)";
+CM_ BO_ 993 "Vector__XXX ECU message: LV power state party; frame length from the layout, not yet observed on a vehicle bus";
+CM_ SG_ 993 VCFRONT_vehiclePowerStatePTY "Front body controller: vehicle power state PTY";
 CM_ BO_ 260 "Front body controller message: party debug; frame length from the layout, not yet observed on a vehicle bus";
 CM_ SG_ 260 VCFRONT_vcleftHighPower "Front body controller: vcleft high power";
 CM_ SG_ 260 VCFRONT_vcrightHighPower "Front body controller: vcright high power";
@@ -762,6 +767,9 @@ BA_ "VFrameFormat" BO_ 17 0;
 BA_ "GenMsgCycleTime" BO_ 289 10;
 BA_ "GenMsgSendType" BO_ 289 0;
 BA_ "VFrameFormat" BO_ 289 0;
+BA_ "GenMsgCycleTime" BO_ 993 0;
+BA_ "GenMsgSendType" BO_ 993 8;
+BA_ "VFrameFormat" BO_ 993 0;
 BA_ "GenMsgCycleTime" BO_ 260 100;
 BA_ "GenMsgSendType" BO_ 260 0;
 BA_ "VFrameFormat" BO_ 260 0;
@@ -1065,6 +1073,7 @@ BA_ "Confidence" SG_ 289 RCM_nearDeployRollover 1;
 BA_ "GenSigSNA" SG_ 289 RCM_nearDeployRollover "3";
 BA_ "Confidence" SG_ 289 RCM_crashAlgoWakeup 1;
 BA_ "GenSigSNA" SG_ 289 RCM_crashAlgoWakeup "3";
+BA_ "Confidence" SG_ 993 VCFRONT_vehiclePowerStatePTY 2;
 BA_ "Confidence" SG_ 260 VCFRONT_vcleftHighPower 2;
 BA_ "Confidence" SG_ 260 VCFRONT_vcrightHighPower 2;
 BA_ "Confidence" SG_ 260 VCFRONT_uiHighPower 2;

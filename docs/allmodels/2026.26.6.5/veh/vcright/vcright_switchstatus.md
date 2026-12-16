@@ -1,12 +1,12 @@
 ---
 layout: default
 title: "VCRIGHT_switchStatus (0x3C3) — Right body controller, Tesla Model 3 / Model Y (union) 2026.26.6.5 VEH CAN"
-description: "Right body controller message: switch status. Tesla Model 3 / Model Y (union) CAN bus message VCRIGHT_switchStatus (0x3C3) of Right body controller, firmware 2026.26.6.5, 42 signals (VCRIGHT_switchStatusIndex, VCRIGHT_btnWindowUpRF, VCRIGHT_btnWindowAutoUpRF, VCRIGHT_btnWindowDownRF and 38 more). Bit layout, scaling, units and value tables."
+description: "Right body controller message: switch status. Tesla Model 3 / Model Y (union) CAN bus message VCRIGHT_switchStatus (0x3C3) of Right body controller, firmware 2026.26.6.5, 43 signals (VCRIGHT_switchStatusIndex, VCRIGHT_btnWindowUpRF, VCRIGHT_btnWindowAutoUpRF, VCRIGHT_btnWindowDownRF and 39 more). Bit layout, scaling, units and value tables."
 ---
 
 # VCRIGHT_switchStatus (0x3C3) — Right body controller, Tesla Model 3 / Model Y (union) 2026.26.6.5 VEH CAN
 
-Right body controller message: switch status; frame length observed on a vehicle bus. This page documents the 42 signals of VCRIGHT_switchStatus as defined for Tesla Model 3 / Model Y (union) firmware 2026.26.6.5 on the VEH bus.
+Right body controller message: switch status; frame length observed on a vehicle bus. This page documents the 43 signals of VCRIGHT_switchStatus as defined for Tesla Model 3 / Model Y (union) firmware 2026.26.6.5 on the VEH bus.
 
 ## Message details
 
@@ -23,7 +23,7 @@ Right body controller message: switch status; frame length observed on a vehicle
 | Transmitter | VCRIGHT |
 | Frame length | 8 bytes |
 | Cycle time | 100 ms |
-| Signals | 42 |
+| Signals | 43 |
 
 ## Signals of VCRIGHT_switchStatus
 
@@ -54,6 +54,7 @@ Tesla Model 3 / Model Y (union) CAN bus signals in `VCRIGHT_switchStatus`: start
 | `VCRIGHT_btnWindowSwPackAutoUpRR` |  | Position from firmware; message assignment inferred. | 50\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | plausible |
 | `VCRIGHT_btnWindowSwPackDownRR` |  | Position from firmware; message assignment inferred. | 51\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | plausible |
 | `VCRIGHT_btnWindowSwPackAutoDwnRR` |  | Position from firmware; message assignment inferred. | 52\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | plausible |
+| `VCRIGHT_3RowRightBuckleSwitch` |  | Right body controller: 3 row right buckle switch | 62\|2 | little-endian | unsigned | 1 | 0 |  | 0 to 3 |  | layout-only |
 | `VCRIGHT_frontBuckleSwitch` | page 0 | Right body controller: front buckle switch | 40\|2 | little-endian | unsigned | 1 | 0 |  | 0 to 3 | 0 = `SWITCH_SNA`<br>1 = `SWITCH_OFF`<br>2 = `SWITCH_ON`<br>3 = `SWITCH_FAULT` | plausible |
 | `VCRIGHT_rearCenterBuckleSwitch` | page 0 | Right body controller: rear center buckle switch | 44\|2 | little-endian | unsigned | 1 | 0 |  | 0 to 3 | 0 = `SWITCH_SNA`<br>1 = `SWITCH_OFF`<br>2 = `SWITCH_ON`<br>3 = `SWITCH_FAULT` | plausible |
 | `VCRIGHT_rearRightBuckleSwitch` | page 0 | Right body controller: rear right buckle switch | 46\|2 | little-endian | unsigned | 1 | 0 |  | 0 to 3 | 0 = `SWITCH_SNA`<br>1 = `SWITCH_OFF`<br>2 = `SWITCH_ON`<br>3 = `SWITCH_FAULT` | plausible |
