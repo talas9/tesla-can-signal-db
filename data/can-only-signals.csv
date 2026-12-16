@@ -30,3 +30,13 @@ Model3,VEH,785,2,0,HVBMS_0x311,HVBMS_0x311_b11_1,,,11,1,1,0,1,0,,"Battery comput
 Model3,VEH,785,2,0,HVBMS_0x311,HVBMS_0x311_b12_1,,,12,1,1,0,1,0,,"Battery computer field at bits 12-12; position from firmware, meaning not yet known",,,,layout-only
 Model3,VEH,785,2,0,HVBMS_0x311,HVBMS_0x311_b13_1,,,13,1,1,0,1,0,,"Battery computer field at bits 13-13; position from firmware, meaning not yet known",,,,layout-only
 Model3,VEH,1106,3,0,HVBMS_0x452,HVBMS_0x452_b0_10,,,0,10,1,0,1,0,,"Battery computer field at bits 0-9; position from firmware, meaning not yet known",,,,layout-only
+Model3;ModelY,VEH,745,8,0,DIF_powerSlow,DIF_elecPowerSlow,,,0,11,1,0,0.5,0,,,,,,layout-only
+Model3;ModelY,VEH,745,8,0,DIF_powerSlow,DIF_heatPowerOptimalSlow,,,16,8,1,0,0.08,0,,,,,,layout-only
+Model3;ModelY,VEH,745,8,0,DIF_powerSlow,DIF_heatPowerMaxSlow,,,24,8,1,0,0.08,0,,,,,,layout-only
+Model3;ModelY,VEH,745,8,0,DIF_powerSlow,DIF_heatPowerActualSlow,,,32,8,1,0,0.08,0,,,,,,layout-only
+Model3;ModelY,VEH,745,8,0,DIF_powerSlow,DIF_excessHeatCommandSlow,,,40,8,1,0,0.08,0,,,,,,layout-only
+Model3;ModelY,VEH,745,8,0,DIF_powerSlow,DIF_drivePowerMaxSlow,,,48,9,1,0,1,0,,,,,,layout-only
+Model3;ModelY,PARTY,993,8,0,VCFRONT_LVPowerStateParty,VCFRONT_vehiclePowerStatePTY,,,0,2,1,0,1,0,,,,,,layout-only
+Model3;ModelY,VEH,1207,8,0,VCSEC_authenticationWithMac,VCSEC_vehicleLockStatus2,,,0,4,1,0,1,0,,,,,,layout-only
+Model3;ModelY,CH,1352,8,0,APB_info,APB_infoIndex,,,0,8,1,0,1,0,,,,,,layout-only
+Model3;ModelY,CH,1352,8,0,APB_info,APB_buildType,,,8,8,1,0,1,0,,,,,,layout-only

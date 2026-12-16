@@ -372,6 +372,14 @@ BO_ 741 DIF_power: 8 DIF
  SG_ DIF_excessHeatCommand : 40|8@1+ (0.08,0) [0|20] "kW" Vector__XXX
  SG_ DIF_drivePowerMax : 48|9@1+ (1,0) [0|400] "kW" Vector__XXX
 
+BO_ 745 DIF_powerSlow: 8 Vector__XXX
+ SG_ DIF_elecPowerSlow : 0|11@1+ (0.5,0) [0|1023.5] "" Vector__XXX
+ SG_ DIF_heatPowerOptimalSlow : 16|8@1+ (0.08,0) [0|20.4] "" Vector__XXX
+ SG_ DIF_heatPowerMaxSlow : 24|8@1+ (0.08,0) [0|20.4] "" Vector__XXX
+ SG_ DIF_heatPowerActualSlow : 32|8@1+ (0.08,0) [0|20.4] "" Vector__XXX
+ SG_ DIF_excessHeatCommandSlow : 40|8@1+ (0.08,0) [0|20.4] "" Vector__XXX
+ SG_ DIF_drivePowerMaxSlow : 48|9@1+ (1,0) [0|511] "" Vector__XXX
+
 BO_ 1367 DIF_thermalControl: 5 DIF
  SG_ DIF_passiveInletTempReq : 0|8@1+ (1,-40) [-40|215] "DegC" Vector__XXX
  SG_ DIF_activeInletTempReq : 8|8@1+ (1,-40) [-40|215] "DegC" Vector__XXX
@@ -2926,6 +2934,9 @@ BO_ 825 VCSEC_authentication: 8 VCSEC
  SG_ VCSEC_remoteStartActive : 61|2@1+ (1,0) [0|3] "" Vector__XXX
  SG_ VCSEC_keyPairDesired : 63|1@1+ (1,0) [0|1] "" Vector__XXX
 
+BO_ 1207 VCSEC_authenticationWithMac: 8 Vector__XXX
+ SG_ VCSEC_vehicleLockStatus2 : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+
 BO_ 1824 VCSEC_ecuConfig: 5 VCSEC
  SG_ VCSEC_ECUConfigCRC32 : 0|32@1+ (1,0) [0|4294967295] "" Vector__XXX
  SG_ VCSEC_autoWriteConfig : 32|1@1+ (1,0) [0|1] "" Vector__XXX
@@ -3515,6 +3526,13 @@ CM_ SG_ 741 DIF_heatPowerMax "Drive Inverter maximum heat power capability";
 CM_ SG_ 741 DIF_heatPowerActual "Drive Inverter heat power";
 CM_ SG_ 741 DIF_excessHeatCommand "Drive Inverter excess heat command";
 CM_ SG_ 741 DIF_drivePowerMax "Front drive inverter: drive power max; raw 511 = signal not available (SNA)";
+CM_ BO_ 745 "Vector__XXX ECU message: power slow; frame length from the layout, not yet observed on a vehicle bus";
+CM_ SG_ 745 DIF_elecPowerSlow "Front drive inverter: elec power slow";
+CM_ SG_ 745 DIF_heatPowerOptimalSlow "Front drive inverter: heat power optimal slow";
+CM_ SG_ 745 DIF_heatPowerMaxSlow "Front drive inverter: heat power max slow";
+CM_ SG_ 745 DIF_heatPowerActualSlow "Front drive inverter: heat power actual slow";
+CM_ SG_ 745 DIF_excessHeatCommandSlow "Front drive inverter: excess heat command slow";
+CM_ SG_ 745 DIF_drivePowerMaxSlow "Front drive inverter: drive power max slow";
 CM_ BO_ 1367 "Front drive inverter message: thermal control; frame length from the layout, not yet observed on a vehicle bus";
 CM_ SG_ 1367 DIF_passiveInletTempReq "Front drive inverter: passive inlet temp req";
 CM_ SG_ 1367 DIF_activeInletTempReq "Front drive inverter: active inlet temp req";
@@ -5943,6 +5961,8 @@ CM_ SG_ 825 VCSEC_keyChannelIndexed "Vehicle security controller: key channel in
 CM_ SG_ 825 VCSEC_authRequested "An authentication request was sent from the security controller to the authentication device.";
 CM_ SG_ 825 VCSEC_remoteStartActive "Indicates when a remote start request terminated by the Vehicle Security Controller (VCSEC) is active.";
 CM_ SG_ 825 VCSEC_keyPairDesired "Vehicle security controller: key pair desired";
+CM_ BO_ 1207 "Vector__XXX ECU message: authentication with mac; frame length from the layout, not yet observed on a vehicle bus";
+CM_ SG_ 1207 VCSEC_vehicleLockStatus2 "Vehicle security controller: vehicle lock status2";
 CM_ BO_ 1824 "Vehicle security controller message: ecu config; frame length from the layout, not yet observed on a vehicle bus";
 CM_ SG_ 1824 VCSEC_ECUConfigCRC32 "Vehicle security controller: ECU config CRC32";
 CM_ SG_ 1824 VCSEC_autoWriteConfig "Vehicle security controller: auto write config";
@@ -6152,6 +6172,9 @@ BA_ "VFrameFormat" BO_ 1001 0;
 BA_ "GenMsgCycleTime" BO_ 741 1000;
 BA_ "GenMsgSendType" BO_ 741 0;
 BA_ "VFrameFormat" BO_ 741 0;
+BA_ "GenMsgCycleTime" BO_ 745 0;
+BA_ "GenMsgSendType" BO_ 745 8;
+BA_ "VFrameFormat" BO_ 745 0;
 BA_ "GenMsgCycleTime" BO_ 1367 1000;
 BA_ "GenMsgSendType" BO_ 1367 0;
 BA_ "VFrameFormat" BO_ 1367 0;
@@ -6530,6 +6553,9 @@ BA_ "VFrameFormat" BO_ 602 0;
 BA_ "GenMsgCycleTime" BO_ 825 100;
 BA_ "GenMsgSendType" BO_ 825 0;
 BA_ "VFrameFormat" BO_ 825 0;
+BA_ "GenMsgCycleTime" BO_ 1207 0;
+BA_ "GenMsgSendType" BO_ 1207 8;
+BA_ "VFrameFormat" BO_ 1207 0;
 BA_ "GenMsgCycleTime" BO_ 1824 10000;
 BA_ "GenMsgSendType" BO_ 1824 0;
 BA_ "VFrameFormat" BO_ 1824 0;
@@ -6892,6 +6918,12 @@ BA_ "Confidence" SG_ 741 DIF_heatPowerActual 1;
 BA_ "Confidence" SG_ 741 DIF_excessHeatCommand 1;
 BA_ "Confidence" SG_ 741 DIF_drivePowerMax 1;
 BA_ "GenSigSNA" SG_ 741 DIF_drivePowerMax "511";
+BA_ "Confidence" SG_ 745 DIF_elecPowerSlow 2;
+BA_ "Confidence" SG_ 745 DIF_heatPowerOptimalSlow 2;
+BA_ "Confidence" SG_ 745 DIF_heatPowerMaxSlow 2;
+BA_ "Confidence" SG_ 745 DIF_heatPowerActualSlow 2;
+BA_ "Confidence" SG_ 745 DIF_excessHeatCommandSlow 2;
+BA_ "Confidence" SG_ 745 DIF_drivePowerMaxSlow 2;
 BA_ "Confidence" SG_ 1367 DIF_passiveInletTempReq 1;
 BA_ "Confidence" SG_ 1367 DIF_activeInletTempReq 1;
 BA_ "Confidence" SG_ 1367 DIF_coolantFlowReq 1;
@@ -9702,6 +9734,7 @@ BA_ "GenSigSNA" SG_ 825 VCSEC_keyChannelIndexed "15";
 BA_ "Confidence" SG_ 825 VCSEC_authRequested 1;
 BA_ "Confidence" SG_ 825 VCSEC_remoteStartActive 1;
 BA_ "Confidence" SG_ 825 VCSEC_keyPairDesired 2;
+BA_ "Confidence" SG_ 1207 VCSEC_vehicleLockStatus2 2;
 BA_ "Confidence" SG_ 1824 VCSEC_ECUConfigCRC32 2;
 BA_ "Confidence" SG_ 1824 VCSEC_autoWriteConfig 2;
 BA_ "Confidence" SG_ 1824 VCSEC_requestForConfig 2;

@@ -1,12 +1,12 @@
 ---
 layout: default
 title: "VCFRONT_lighting (0x3F5) — Front body controller, Tesla Model 3 / Model Y (union) 2026.26.6.5 VEH CAN"
-description: "Front body controller message: lighting. Tesla Model 3 / Model Y (union) CAN bus message VCFRONT_lighting (0x3F5) of Front body controller, firmware 2026.26.6.5, 20 signals (VCFRONT_indicatorLeftRequest, VCFRONT_indicatorRightRequest, VCFRONT_hazardLightRequest, VCFRONT_ambientLightingBrightnes and 16 more). Bit layout, scaling, units and value tables."
+description: "Front body controller message: lighting. Tesla Model 3 / Model Y (union) CAN bus message VCFRONT_lighting (0x3F5) of Front body controller, firmware 2026.26.6.5, 28 signals (VCFRONT_indicatorLeftRequest, VCFRONT_indicatorRightRequest, VCFRONT_hazardLightRequest, VCFRONT_ambientLightingBrightnes and 24 more). Bit layout, scaling, units and value tables."
 ---
 
 # VCFRONT_lighting (0x3F5) — Front body controller, Tesla Model 3 / Model Y (union) 2026.26.6.5 VEH CAN
 
-Front body controller message: lighting; frame length observed on a vehicle bus. This page documents the 20 signals of VCFRONT_lighting as defined for Tesla Model 3 / Model Y (union) firmware 2026.26.6.5 on the VEH bus.
+Front body controller message: lighting; frame length observed on a vehicle bus. This page documents the 28 signals of VCFRONT_lighting as defined for Tesla Model 3 / Model Y (union) firmware 2026.26.6.5 on the VEH bus.
 
 ## Message details
 
@@ -23,7 +23,7 @@ Front body controller message: lighting; frame length observed on a vehicle bus.
 | Transmitter | VCFRONT |
 | Frame length | 8 bytes |
 | Cycle time | 100 ms |
-| Signals | 20 |
+| Signals | 28 |
 
 ## Signals of VCFRONT_lighting
 
@@ -37,6 +37,8 @@ Tesla Model 3 / Model Y (union) CAN bus signals in `VCFRONT_lighting`: start bit
 | `VCFRONT_ambientLightingBrightnes` | Front body controller: ambient lighting brightnes; raw 255 = signal not available (SNA) | 8\|8 | little-endian | unsigned | 0.5 | 0 | % | 0 to 127 | 255 = `SNA` | validated |
 | `VCFRONT_switchLightingBrightness` | Front body controller: switch lighting brightness; raw 255 = signal not available (SNA) | 16\|8 | little-endian | unsigned | 0.5 | 0 | % | 0 to 127 | 255 = `SNA` | validated |
 | `VCFRONT_courtesyLightingRequest` | Flag to request courtesy lighting | 24\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | validated |
+| `VCFRONT_approachLightingRequest` | Front body controller: approach lighting request | 25\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
+| `VCFRONT_seeYouHomeLightingReq` | Front body controller: see you home lighting req | 26\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
 | `VCFRONT_hazardSwitchBacklight` | Front body controller: hazard switch backlight | 27\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | validated |
 | `VCFRONT_highBeamControlState` | State of the virtual high beam stalk | 28\|2 | little-endian | unsigned | 1 | 0 |  | 0 to 3 | 0 = `HIGH_BEAM_CONTROL_IDLE`<br>1 = `HIGH_BEAM_CONTROL_INTERMITTENT`<br>2 = `HIGH_BEAM_CONTROL_LATCHED`<br>3 = `HIGH_BEAM_CONTROL_DAS_AUTO` | validated |
 | `VCFRONT_dynamicBrakeLightState` | Front body controller: dynamic brake light state | 30\|2 | little-endian | unsigned | 1 | 0 |  | 0 to 3 | 0 = `DYNAMIC_BRAKE_LIGHT_OFF`<br>1 = `DYNAMIC_BRAKE_LIGHT_ACTIVE_LOW`<br>2 = `DYNAMIC_BRAKE_LIGHT_ACTIVE_HIGH` | validated |
@@ -51,6 +53,12 @@ Tesla Model 3 / Model Y (union) CAN bus signals in `VCFRONT_lighting`: start bit
 | `VC_fastFlashHazardsActive` | Front body controller: fast flash hazards active | 49\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | validated |
 | `VCFRONT_indicatorLeftInternal` | Front body controller: indicator left internal | 50\|2 | little-endian | unsigned | 1 | 0 |  | 0 to 3 | 0 = `TURN_SIGNAL_OFF`<br>1 = `TURN_SIGNAL_ACTIVE_LOW`<br>2 = `TURN_SIGNAL_ACTIVE_HIGH` | validated |
 | `VCFRONT_indicatorRightInternal` | Front body controller: indicator right internal | 52\|2 | little-endian | unsigned | 1 | 0 |  | 0 to 3 | 0 = `TURN_SIGNAL_OFF`<br>1 = `TURN_SIGNAL_ACTIVE_LOW`<br>2 = `TURN_SIGNAL_ACTIVE_HIGH` | validated |
+| `VCFRONT_parkLeftStatus` | Front body controller: park left status | 54\|2 | little-endian | unsigned | 1 | 0 |  | 0 to 3 | 0 = `LIGHT_OFF`<br>1 = `LIGHT_ON`<br>2 = `LIGHT_FAULT`<br>3 = `LIGHT_SNA` | layout-only |
+| `VCFRONT_parkRightStatus` | Front body controller: park right status | 56\|2 | little-endian | unsigned | 1 | 0 |  | 0 to 3 | 0 = `LIGHT_OFF`<br>1 = `LIGHT_ON`<br>2 = `LIGHT_FAULT`<br>3 = `LIGHT_SNA` | layout-only |
+| `VCFRONT_highBeamSwitchActive` | Front body controller: high beam switch active | 58\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
+| `VCFRONT_simLatchingStalk` | Front body controller: sim latching stalk | 59\|2 | little-endian | unsigned | 1 | 0 |  | 0 to 3 | 0 = `SIMULATED_LATCHING_STALK_IDLE`<br>1 = `SIMULATED_LATCHING_STALK_LEFT`<br>2 = `SIMULATED_LATCHING_STALK_RIGHT`<br>3 = `SIMULATED_LATCHING_STALK_SNA` | layout-only |
+| `VCFRONT_lowBeamsOnForDRL` | Front body controller: low beams on for DRL | 61\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
+| `VCFRONT_lowBeamsCalibrated` | Front body controller: low beams calibrated | 62\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
 
 ## Download the DBC file
 

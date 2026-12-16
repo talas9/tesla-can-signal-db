@@ -6494,6 +6494,7 @@ BO_ 528 CP_status: 8 CP
  SG_ CP_faultLineV : 48|10@1+ (0.00455057667568,0) [0|4.65523993922] "V" Vector__XXX
  SG_ CP_faultLineSetByCP : 58|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ CP_AuthManagerState : 59|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ CP_coverClosed : 63|1@1+ (1,0) [0|1] "" Vector__XXX
 
 BO_ 893 CP_thermalStatus: 8 CP
  SG_ CP_thermalStatusSelect M : 0|1@1+ (1,0) [0|1] "" Vector__XXX
@@ -16343,6 +16344,7 @@ BO_ 983 IDB_alertMatrix: 8 IDB
 
 BO_ 828 IDB_info: 8 IDB
  SG_ IDB_infoIndex M : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ IDB_infoBuildType : 8|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ IDB_infoPcbaID m11 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ IDB_infoAssemblyID m11 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ IDB_infoUsageID m11 : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
@@ -23005,6 +23007,7 @@ BO_ 998 RCU_alertMatrix: 8 RCU
 
 BO_ 831 RCU_info: 8 RCU
  SG_ RCU_infoIndex M : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ RCU_infoBuildType : 8|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ RCU_infoPcbaID m11 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ RCU_infoAssemblyID m11 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
  SG_ RCU_infoUsageID m11 : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
@@ -26231,6 +26234,7 @@ BO_ 291 UI_alertMatrix1: 8 UI
  SG_ UI_a022_ApeFusesEtc : 21|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ UI_a023_CellInternetCheckFailed : 22|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ UI_a024_WifiInternetCheckFailed : 23|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ UI_a025_WifiOnlineCheckFailed : 24|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ UI_a026_ModemResetLoopDetected : 25|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ UI_a027_AutoSteerMIA : 26|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ UI_a028_FrontTrunkPopupClosed : 27|1@1+ (1,0) [0|1] "" Vector__XXX
@@ -34908,6 +34912,13 @@ BO_ 1014 VCFRONT_lightStatus: 8 VCFRONT
  SG_ VC_rightHeadlampHealth : 33|3@1+ (1,0) [0|7] "" Vector__XXX
  SG_ VC_leftHeadlampHealth : 36|3@1+ (1,0) [0|7] "" Vector__XXX
  SG_ VCFRONT_lightStatusMuxIndex M : 39|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ VC_hcmrMigrationOTAStateWasActiv : 57|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VC_hcmrMigrationOTAStateNotActiv : 58|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VC_hcmrMigrationVehicleUpdateAct : 59|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VC_hcmrMigrationOnLVSupport : 60|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VC_hcmrMigrationMigrationNotStar : 61|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VC_hcmrMigrationStallDetectionEn : 62|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VC_hcmrMigrationWindowOpen : 63|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ VCFRONT_isAdaptiveHighBeamAvaila m1 : 42|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ VCFRONT_isAdaptiveHighBeamFaulte m1 : 43|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ VCFRONT_isBendLightingAvailable m1 : 44|1@1+ (1,0) [0|1] "" Vector__XXX
@@ -34922,6 +34933,8 @@ BO_ 1013 VCFRONT_lighting: 8 VCFRONT
  SG_ VCFRONT_ambientLightingBrightnes : 8|8@1+ (0.5,0) [0|127] "%" Vector__XXX
  SG_ VCFRONT_switchLightingBrightness : 16|8@1+ (0.5,0) [0|127] "%" Vector__XXX
  SG_ VCFRONT_courtesyLightingRequest : 24|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VCFRONT_approachLightingRequest : 25|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VCFRONT_seeYouHomeLightingReq : 26|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ VCFRONT_hazardSwitchBacklight : 27|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ VCFRONT_highBeamControlState : 28|2@1+ (1,0) [0|3] "" Vector__XXX
  SG_ VCFRONT_dynamicBrakeLightState : 30|2@1+ (1,0) [0|3] "" Vector__XXX
@@ -34936,6 +34949,12 @@ BO_ 1013 VCFRONT_lighting: 8 VCFRONT
  SG_ VC_fastFlashHazardsActive : 49|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ VCFRONT_indicatorLeftInternal : 50|2@1+ (1,0) [0|3] "" Vector__XXX
  SG_ VCFRONT_indicatorRightInternal : 52|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ VCFRONT_parkLeftStatus : 54|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ VCFRONT_parkRightStatus : 56|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ VCFRONT_highBeamSwitchActive : 58|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VCFRONT_simLatchingStalk : 59|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ VCFRONT_lowBeamsOnForDRL : 61|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VCFRONT_lowBeamsCalibrated : 62|1@1+ (1,0) [0|1] "" Vector__XXX
 
 BO_ 1801 VCFRONT_logging0point1Hz: 8 VCFRONT
  SG_ VCFRONT_logging0point1HzIndex M : 0|6@1+ (1,0) [0|63] "" Vector__XXX
@@ -40548,6 +40567,7 @@ BO_ 963 VCRIGHT_switchStatus: 8 VCRIGHT
  SG_ VCRIGHT_btnWindowSwPackAutoUpRR : 50|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ VCRIGHT_btnWindowSwPackDownRR : 51|1@1+ (1,0) [0|1] "" Vector__XXX
  SG_ VCRIGHT_btnWindowSwPackAutoDwnRR : 52|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VCRIGHT_3RowRightBuckleSwitch : 62|2@1+ (1,0) [0|3] "" Vector__XXX
  SG_ VCRIGHT_frontBuckleSwitch m0 : 40|2@1+ (1,0) [0|3] "" Vector__XXX
  SG_ VCRIGHT_rearCenterBuckleSwitch m0 : 44|2@1+ (1,0) [0|3] "" Vector__XXX
  SG_ VCRIGHT_rearRightBuckleSwitch m0 : 46|2@1+ (1,0) [0|3] "" Vector__XXX
@@ -50807,6 +50827,7 @@ CM_ SG_ 528 CP_evseGridFormHardwareType "Reports Electric Vehicle Supply Equipme
 CM_ SG_ 528 CP_faultLineV "Charge port controller: fault line v";
 CM_ SG_ 528 CP_faultLineSetByCP "Reports that the Charge Port (CP) triggered the hardware fault line.";
 CM_ SG_ 528 CP_AuthManagerState "Charge port controller: auth manager state";
+CM_ SG_ 528 CP_coverClosed "Charge port controller: cover closed";
 CM_ BO_ 893 "Charge port controller message: thermal status";
 CM_ SG_ 893 CP_thermalStatusSelect "Charge port controller: thermal status select";
 CM_ SG_ 893 CP_dcPinTemperature "Sensed temperature of the charge port DC pins. Position from firmware; message assignment inferred.";
@@ -60483,6 +60504,7 @@ CM_ SG_ 983 IDB_a156_PMlocStateChecksum "IDB ECU: a156 p mloc state checksum";
 CM_ SG_ 983 IDB_a157_PMlocStateCounter "IDB ECU: a157 p mloc state counter";
 CM_ BO_ 828 "IDB ECU message: info";
 CM_ SG_ 828 IDB_infoIndex "IDB ECU: info index";
+CM_ SG_ 828 IDB_infoBuildType "IDB ECU: info build type";
 CM_ SG_ 828 IDB_infoPcbaID "IDB ECU: info pcba ID";
 CM_ SG_ 828 IDB_infoAssemblyID "IDB ECU: info assembly ID";
 CM_ SG_ 828 IDB_infoUsageID "IDB ECU: info usage ID";
@@ -67065,6 +67087,7 @@ CM_ SG_ 998 RCU_a065_ESPredundantBrakingStat "RCU ECU: a065 ES predundant brakin
 CM_ SG_ 998 RCU_a066_ESPredundantBrakingStat "RCU ECU: a066 ES predundant braking status checksum";
 CM_ BO_ 831 "RCU ECU message: info";
 CM_ SG_ 831 RCU_infoIndex "RCU ECU: info index";
+CM_ SG_ 831 RCU_infoBuildType "RCU ECU: info build type";
 CM_ SG_ 831 RCU_infoPcbaID "RCU ECU: info pcba ID";
 CM_ SG_ 831 RCU_infoAssemblyID "RCU ECU: info assembly ID";
 CM_ SG_ 831 RCU_infoUsageID "RCU ECU: info usage ID";
@@ -70199,6 +70222,7 @@ CM_ SG_ 291 UI_a021_RearSeatbeltUnbuckled "Touchscreen user interface computer: 
 CM_ SG_ 291 UI_a022_ApeFusesEtc "Touchscreen user interface computer: a022 ape fuses etc";
 CM_ SG_ 291 UI_a023_CellInternetCheckFailed "Touchscreen user interface computer: a023 cell internet check failed";
 CM_ SG_ 291 UI_a024_WifiInternetCheckFailed "Touchscreen user interface computer: a024 wifi internet check failed";
+CM_ SG_ 291 UI_a025_WifiOnlineCheckFailed "Touchscreen user interface computer: a025 wifi online check failed";
 CM_ SG_ 291 UI_a026_ModemResetLoopDetected "Touchscreen user interface computer: a026 modem reset loop detected";
 CM_ SG_ 291 UI_a027_AutoSteerMIA "Touchscreen user interface computer: a027 auto steer MIA";
 CM_ SG_ 291 UI_a028_FrontTrunkPopupClosed "Touchscreen user interface computer: a028 front trunk popup closed";
@@ -78760,6 +78784,13 @@ CM_ SG_ 1014 VCFRONT_lowBeamsOnForDRL "Shows if the low beam light source is bei
 CM_ SG_ 1014 VC_rightHeadlampHealth "Signal to report whether the right headlamp is powered and communicating";
 CM_ SG_ 1014 VC_leftHeadlampHealth "Signal to report whether the left headlamp is powered and communicating";
 CM_ SG_ 1014 VCFRONT_lightStatusMuxIndex "Front body controller: light status mux index";
+CM_ SG_ 1014 VC_hcmrMigrationOTAStateWasActiv "Front body controller: hcmr migration OTA state was active";
+CM_ SG_ 1014 VC_hcmrMigrationOTAStateNotActiv "Front body controller: hcmr migration OTA state not active";
+CM_ SG_ 1014 VC_hcmrMigrationVehicleUpdateAct "Front body controller: hcmr migration vehicle update active";
+CM_ SG_ 1014 VC_hcmrMigrationOnLVSupport "Front body controller: hcmr migration on LV support";
+CM_ SG_ 1014 VC_hcmrMigrationMigrationNotStar "Front body controller: hcmr migration migration not started";
+CM_ SG_ 1014 VC_hcmrMigrationStallDetectionEn "Front body controller: hcmr migration stall detection enabled";
+CM_ SG_ 1014 VC_hcmrMigrationWindowOpen "Front body controller: hcmr migration window open";
 CM_ SG_ 1014 VCFRONT_isAdaptiveHighBeamAvaila "Indication that the conditions (country code, hardware config, etc.) are acceptable to use the advanced driving beam feature.";
 CM_ SG_ 1014 VCFRONT_isAdaptiveHighBeamFaulte "Detects if adaptive high beam functionality is unavailable or not operating as expected due to other dependencies.";
 CM_ SG_ 1014 VCFRONT_isBendLightingAvailable "Detects if region and hardware conditions currently allow operation of the bend lighting feature.";
@@ -78773,6 +78804,8 @@ CM_ SG_ 1013 VCFRONT_hazardLightRequest "Front body controller: hazard light req
 CM_ SG_ 1013 VCFRONT_ambientLightingBrightnes "Front body controller: ambient lighting brightnes; raw 255 = signal not available (SNA)";
 CM_ SG_ 1013 VCFRONT_switchLightingBrightness "Front body controller: switch lighting brightness; raw 255 = signal not available (SNA)";
 CM_ SG_ 1013 VCFRONT_courtesyLightingRequest "Flag to request courtesy lighting";
+CM_ SG_ 1013 VCFRONT_approachLightingRequest "Front body controller: approach lighting request";
+CM_ SG_ 1013 VCFRONT_seeYouHomeLightingReq "Front body controller: see you home lighting req";
 CM_ SG_ 1013 VCFRONT_hazardSwitchBacklight "Front body controller: hazard switch backlight";
 CM_ SG_ 1013 VCFRONT_highBeamControlState "State of the virtual high beam stalk";
 CM_ SG_ 1013 VCFRONT_dynamicBrakeLightState "Front body controller: dynamic brake light state";
@@ -78787,6 +78820,12 @@ CM_ SG_ 1013 VCFRONT_lightingCustomState "Custom lighting mode substate";
 CM_ SG_ 1013 VC_fastFlashHazardsActive "Front body controller: fast flash hazards active";
 CM_ SG_ 1013 VCFRONT_indicatorLeftInternal "Front body controller: indicator left internal";
 CM_ SG_ 1013 VCFRONT_indicatorRightInternal "Front body controller: indicator right internal";
+CM_ SG_ 1013 VCFRONT_parkLeftStatus "Front body controller: park left status";
+CM_ SG_ 1013 VCFRONT_parkRightStatus "Front body controller: park right status";
+CM_ SG_ 1013 VCFRONT_highBeamSwitchActive "Front body controller: high beam switch active";
+CM_ SG_ 1013 VCFRONT_simLatchingStalk "Front body controller: sim latching stalk";
+CM_ SG_ 1013 VCFRONT_lowBeamsOnForDRL "Front body controller: low beams on for DRL";
+CM_ SG_ 1013 VCFRONT_lowBeamsCalibrated "Front body controller: low beams calibrated";
 CM_ BO_ 1801 "Front body controller message: logging0point1 hz";
 CM_ SG_ 1801 VCFRONT_logging0point1HzIndex "Front body controller: logging0point1 hz index";
 CM_ SG_ 1801 VC_leftHeadlampCurrentVerticalPo "Front body controller: left headlamp current vertical position";
@@ -84333,6 +84372,7 @@ CM_ SG_ 963 VCRIGHT_btnWindowSwPackUpRR "Position from firmware; message assignm
 CM_ SG_ 963 VCRIGHT_btnWindowSwPackAutoUpRR "Position from firmware; message assignment inferred.";
 CM_ SG_ 963 VCRIGHT_btnWindowSwPackDownRR "Position from firmware; message assignment inferred.";
 CM_ SG_ 963 VCRIGHT_btnWindowSwPackAutoDwnRR "Position from firmware; message assignment inferred.";
+CM_ SG_ 963 VCRIGHT_3RowRightBuckleSwitch "Right body controller: 3 row right buckle switch";
 CM_ SG_ 963 VCRIGHT_frontBuckleSwitch "Right body controller: front buckle switch";
 CM_ SG_ 963 VCRIGHT_rearCenterBuckleSwitch "Right body controller: rear center buckle switch";
 CM_ SG_ 963 VCRIGHT_rearRightBuckleSwitch "Right body controller: rear right buckle switch";
@@ -96732,6 +96772,7 @@ BA_ "GenSigSNA" SG_ 528 CP_evseGridFormHardwareType "15";
 BA_ "Confidence" SG_ 528 CP_faultLineV 0;
 BA_ "Confidence" SG_ 528 CP_faultLineSetByCP 0;
 BA_ "Confidence" SG_ 528 CP_AuthManagerState 0;
+BA_ "Confidence" SG_ 528 CP_coverClosed 2;
 BA_ "Confidence" SG_ 893 CP_thermalStatusSelect 0;
 BA_ "Confidence" SG_ 893 CP_dcPinTemperature 1;
 BA_ "Confidence" SG_ 893 CP_acPinTemperature 1;
@@ -107260,6 +107301,7 @@ BA_ "Confidence" SG_ 983 IDB_a155_PMlocStateDLC 2;
 BA_ "Confidence" SG_ 983 IDB_a156_PMlocStateChecksum 2;
 BA_ "Confidence" SG_ 983 IDB_a157_PMlocStateCounter 2;
 BA_ "Confidence" SG_ 828 IDB_infoIndex 1;
+BA_ "Confidence" SG_ 828 IDB_infoBuildType 2;
 BA_ "Confidence" SG_ 828 IDB_infoPcbaID 2;
 BA_ "Confidence" SG_ 828 IDB_infoAssemblyID 2;
 BA_ "Confidence" SG_ 828 IDB_infoUsageID 2;
@@ -114827,6 +114869,7 @@ BA_ "SystemSignalLongSymbol" SG_ 998 RCU_a065_ESPredundantBrakingStat "RCU_a065_
 BA_ "Confidence" SG_ 998 RCU_a066_ESPredundantBrakingStat 2;
 BA_ "SystemSignalLongSymbol" SG_ 998 RCU_a066_ESPredundantBrakingStat "RCU_a066_ESPredundantBrakingStatusChecksum";
 BA_ "Confidence" SG_ 831 RCU_infoIndex 1;
+BA_ "Confidence" SG_ 831 RCU_infoBuildType 2;
 BA_ "Confidence" SG_ 831 RCU_infoPcbaID 2;
 BA_ "Confidence" SG_ 831 RCU_infoAssemblyID 2;
 BA_ "Confidence" SG_ 831 RCU_infoUsageID 2;
@@ -118342,6 +118385,7 @@ BA_ "Confidence" SG_ 291 UI_a021_RearSeatbeltUnbuckled 2;
 BA_ "Confidence" SG_ 291 UI_a022_ApeFusesEtc 2;
 BA_ "Confidence" SG_ 291 UI_a023_CellInternetCheckFailed 2;
 BA_ "Confidence" SG_ 291 UI_a024_WifiInternetCheckFailed 2;
+BA_ "Confidence" SG_ 291 UI_a025_WifiOnlineCheckFailed 2;
 BA_ "Confidence" SG_ 291 UI_a026_ModemResetLoopDetected 2;
 BA_ "Confidence" SG_ 291 UI_a027_AutoSteerMIA 2;
 BA_ "Confidence" SG_ 291 UI_a028_FrontTrunkPopupClosed 2;
@@ -129012,6 +129056,18 @@ BA_ "Confidence" SG_ 1014 VCFRONT_lowBeamsOnForDRL 1;
 BA_ "Confidence" SG_ 1014 VC_rightHeadlampHealth 0;
 BA_ "Confidence" SG_ 1014 VC_leftHeadlampHealth 0;
 BA_ "Confidence" SG_ 1014 VCFRONT_lightStatusMuxIndex 1;
+BA_ "Confidence" SG_ 1014 VC_hcmrMigrationOTAStateWasActiv 2;
+BA_ "SystemSignalLongSymbol" SG_ 1014 VC_hcmrMigrationOTAStateWasActiv "VC_hcmrMigrationOTAStateWasActive";
+BA_ "Confidence" SG_ 1014 VC_hcmrMigrationOTAStateNotActiv 2;
+BA_ "SystemSignalLongSymbol" SG_ 1014 VC_hcmrMigrationOTAStateNotActiv "VC_hcmrMigrationOTAStateNotActive";
+BA_ "Confidence" SG_ 1014 VC_hcmrMigrationVehicleUpdateAct 2;
+BA_ "SystemSignalLongSymbol" SG_ 1014 VC_hcmrMigrationVehicleUpdateAct "VC_hcmrMigrationVehicleUpdateActive";
+BA_ "Confidence" SG_ 1014 VC_hcmrMigrationOnLVSupport 2;
+BA_ "Confidence" SG_ 1014 VC_hcmrMigrationMigrationNotStar 2;
+BA_ "SystemSignalLongSymbol" SG_ 1014 VC_hcmrMigrationMigrationNotStar "VC_hcmrMigrationMigrationNotStarted";
+BA_ "Confidence" SG_ 1014 VC_hcmrMigrationStallDetectionEn 2;
+BA_ "SystemSignalLongSymbol" SG_ 1014 VC_hcmrMigrationStallDetectionEn "VC_hcmrMigrationStallDetectionEnabled";
+BA_ "Confidence" SG_ 1014 VC_hcmrMigrationWindowOpen 2;
 BA_ "Confidence" SG_ 1014 VCFRONT_isAdaptiveHighBeamAvaila 0;
 BA_ "SystemSignalLongSymbol" SG_ 1014 VCFRONT_isAdaptiveHighBeamAvaila "VCFRONT_isAdaptiveHighBeamAvailable";
 BA_ "Confidence" SG_ 1014 VCFRONT_isAdaptiveHighBeamFaulte 0;
@@ -129029,6 +129085,8 @@ BA_ "GenSigSNA" SG_ 1013 VCFRONT_ambientLightingBrightnes "255";
 BA_ "Confidence" SG_ 1013 VCFRONT_switchLightingBrightness 0;
 BA_ "GenSigSNA" SG_ 1013 VCFRONT_switchLightingBrightness "255";
 BA_ "Confidence" SG_ 1013 VCFRONT_courtesyLightingRequest 0;
+BA_ "Confidence" SG_ 1013 VCFRONT_approachLightingRequest 2;
+BA_ "Confidence" SG_ 1013 VCFRONT_seeYouHomeLightingReq 2;
 BA_ "Confidence" SG_ 1013 VCFRONT_hazardSwitchBacklight 0;
 BA_ "Confidence" SG_ 1013 VCFRONT_highBeamControlState 0;
 BA_ "Confidence" SG_ 1013 VCFRONT_dynamicBrakeLightState 0;
@@ -129049,6 +129107,12 @@ BA_ "Confidence" SG_ 1013 VCFRONT_lightingCustomState 0;
 BA_ "Confidence" SG_ 1013 VC_fastFlashHazardsActive 0;
 BA_ "Confidence" SG_ 1013 VCFRONT_indicatorLeftInternal 0;
 BA_ "Confidence" SG_ 1013 VCFRONT_indicatorRightInternal 0;
+BA_ "Confidence" SG_ 1013 VCFRONT_parkLeftStatus 2;
+BA_ "Confidence" SG_ 1013 VCFRONT_parkRightStatus 2;
+BA_ "Confidence" SG_ 1013 VCFRONT_highBeamSwitchActive 2;
+BA_ "Confidence" SG_ 1013 VCFRONT_simLatchingStalk 2;
+BA_ "Confidence" SG_ 1013 VCFRONT_lowBeamsOnForDRL 2;
+BA_ "Confidence" SG_ 1013 VCFRONT_lowBeamsCalibrated 2;
 BA_ "Confidence" SG_ 1801 VCFRONT_logging0point1HzIndex 0;
 BA_ "Confidence" SG_ 1801 VC_leftHeadlampCurrentVerticalPo 1;
 BA_ "SystemSignalLongSymbol" SG_ 1801 VC_leftHeadlampCurrentVerticalPo "VC_leftHeadlampCurrentVerticalPosition";
@@ -135963,6 +136027,7 @@ BA_ "Confidence" SG_ 963 VCRIGHT_btnWindowSwPackUpRR 1;
 BA_ "Confidence" SG_ 963 VCRIGHT_btnWindowSwPackAutoUpRR 1;
 BA_ "Confidence" SG_ 963 VCRIGHT_btnWindowSwPackDownRR 1;
 BA_ "Confidence" SG_ 963 VCRIGHT_btnWindowSwPackAutoDwnRR 1;
+BA_ "Confidence" SG_ 963 VCRIGHT_3RowRightBuckleSwitch 2;
 BA_ "Confidence" SG_ 963 VCRIGHT_frontBuckleSwitch 1;
 BA_ "Confidence" SG_ 963 VCRIGHT_rearCenterBuckleSwitch 1;
 BA_ "Confidence" SG_ 963 VCRIGHT_rearRightBuckleSwitch 1;
@@ -145800,6 +145865,9 @@ VAL_ 1013 VCFRONT_highBeamLatchingState 3 "LATCHING_STATE_LATCHED" 2 "LATCHING_S
 VAL_ 1013 VCFRONT_lightingCustomState 31 "CUSTOM_LIGHTING_STATE_RESERVED" 14 "CUSTOM_LIGHTING_STATE_ROBOTAXI_WELCOME_RAMP_DOWN" 13 "CUSTOM_LIGHTING_STATE_ROBOTAXI_WELCOME_RAMP_UP" 12 "CUSTOM_LIGHTING_STATE_WELCOME_GOODBYE_SYHL" 11 "CUSTOM_LIGHTING_STATE_WELCOME_GOODBYE_NIGHT" 10 "CUSTOM_LIGHTING_STATE_WELCOME_GOODBYE_DAY" 9 "CUSTOM_LIGHTING_STATE_WELCOME_GOODBYE_UNLOCK" 8 "CUSTOM_LIGHTING_STATE_WELCOME_GOODBYE_LOCK" 7 "CUSTOM_LIGHTING_STATE_SELFTEST" 6 "CUSTOM_LIGHTING_STATE_HAZARD_WARNING_LIGHTS_OFF" 5 "CUSTOM_LIGHTING_STATE_HAZARD_WARNING_LIGHTS_ON" 4 "CUSTOM_LIGHTING_STATE_HAZARD_WARNING_WAIT_FOR_HEADLAMP_POWER" 3 "CUSTOM_LIGHTING_STATE_SENTRY_AWARE_OFF" 2 "CUSTOM_LIGHTING_STATE_SENTRY_AWARE_RAMP_DOWN" 1 "CUSTOM_LIGHTING_STATE_SENTRY_AWARE_RAMP_UP" 0 "CUSTOM_LIGHTING_STATE_NONE" ;
 VAL_ 1013 VCFRONT_indicatorLeftInternal 2 "TURN_SIGNAL_ACTIVE_HIGH" 1 "TURN_SIGNAL_ACTIVE_LOW" 0 "TURN_SIGNAL_OFF" ;
 VAL_ 1013 VCFRONT_indicatorRightInternal 2 "TURN_SIGNAL_ACTIVE_HIGH" 1 "TURN_SIGNAL_ACTIVE_LOW" 0 "TURN_SIGNAL_OFF" ;
+VAL_ 1013 VCFRONT_parkLeftStatus 3 "LIGHT_SNA" 2 "LIGHT_FAULT" 1 "LIGHT_ON" 0 "LIGHT_OFF" ;
+VAL_ 1013 VCFRONT_parkRightStatus 3 "LIGHT_SNA" 2 "LIGHT_FAULT" 1 "LIGHT_ON" 0 "LIGHT_OFF" ;
+VAL_ 1013 VCFRONT_simLatchingStalk 3 "SIMULATED_LATCHING_STALK_SNA" 2 "SIMULATED_LATCHING_STALK_RIGHT" 1 "SIMULATED_LATCHING_STALK_LEFT" 0 "SIMULATED_LATCHING_STALK_IDLE" ;
 VAL_ 1801 VCFRONT_logging0point1HzIndex 35 "END" 34 "DYNAMIC_LEVELING_CONTRIBUTORS" 33 "HEADLAMP_OFFSETS_AND_STATUS" 32 "HEADLAMP_LEFT_ECULESS_IO_DIAGNOSTIC_2" 31 "HEADLAMP_RIGHT_ECULESS_IO_DIAGNOSTIC_2" 30 "HEADLAMP_LEFT_ECULESS_IO_DIAGNOSTIC" 29 "HEADLAMP_RIGHT_ECULESS_IO_DIAGNOSTIC" 28 "COMPRESSOR_WEAR_COUNTERS" 27 "HEADLAMP_RIGHT_EEPROM_INFO" 26 "HEADLAMP_LEFT_EEPROM_INFO" 25 "EXV_VALVE_TYPES" 24 "PART_FAILURE_CONFIDENCE_CONTINUED" 23 "PART_FAILURE_CONFIDENCE" 22 "LIGHT_DEBUG" 21 "HEADLAMP_COMM_FAULT_COUNTERS" 20 "HEADLAMP_MIGRATION" 19 "EXV_TOTAL_DISTANCE_COUNTERS_3" 18 "EXV_TOTAL_DISTANCE_COUNTERS_2" 17 "EXV_TOTAL_DISTANCE_COUNTERS_1" 16 "EXV_CCR_COUNTERS_2" 15 "EXV_CCR_COUNTERS_1" 14 "EXV_CCL_COUNTERS_2" 13 "EXV_CCL_COUNTERS_1" 12 "EXV_LCC_COUNTERS_2" 11 "EXV_LCC_COUNTERS_1" 10 "EXV_RECIRC_COUNTERS_2" 9 "EXV_RECIRC_COUNTERS_1" 8 "EXV_EVAPORATOR_COUNTERS_2" 7 "EXV_EVAPORATOR_COUNTERS_1" 6 "EXV_CHILLER_COUNTERS_2" 5 "EXV_CHILLER_COUNTERS_1" 4 "HEADLAMP_AIMED_POSITION" 3 "HEADLAMP_CURRENT_POSITION" 2 "HCMR_LED_TEMPS" 1 "HCML_LED_TEMPS" 0 "LIGHT_CURRENTS" ;
 VAL_ 1801 VC_leftHeadlampCurrentVerticalPo 1023 "SNA" 1022 "INVALID_POSITION" ;
 VAL_ 1801 VC_leftHeadlampCurrentHorizontal 1023 "SNA" 1022 "INVALID_POSITION" ;

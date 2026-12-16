@@ -1,12 +1,12 @@
 ---
 layout: default
 title: "UI_alertMatrix1 (0x123) — Touchscreen user interface computer, Tesla Model 3 / Model Y (union) 2026.26.6.5 ETH"
-description: "Touchscreen user interface computer message: alert matrix1. Ethernet-side message UI_alertMatrix1 of Touchscreen user interface computer for Tesla Model 3 / Model Y (union) firmware 2026.26.6.5, 63 signals (UI_a001_DriverDoorOpen, UI_a002_DoorOpen, UI_a003_TrunkOpen, UI_a004_FrunkOpen and 59 more). Bit layout, scaling, units and value tables."
+description: "Touchscreen user interface computer message: alert matrix1. Ethernet-side message UI_alertMatrix1 of Touchscreen user interface computer for Tesla Model 3 / Model Y (union) firmware 2026.26.6.5, 64 signals (UI_a001_DriverDoorOpen, UI_a002_DoorOpen, UI_a003_TrunkOpen, UI_a004_FrunkOpen and 60 more). Bit layout, scaling, units and value tables."
 ---
 
 # UI_alertMatrix1 (0x123) — Touchscreen user interface computer, Tesla Model 3 / Model Y (union) 2026.26.6.5 ETH
 
-Touchscreen user interface computer message: alert matrix1. This page documents the 63 signals of UI_alertMatrix1 as defined for Tesla Model 3 / Model Y (union) firmware 2026.26.6.5 (Ethernet-side id, not a CAN id).
+Touchscreen user interface computer message: alert matrix1. This page documents the 64 signals of UI_alertMatrix1 as defined for Tesla Model 3 / Model Y (union) firmware 2026.26.6.5 (Ethernet-side id, not a CAN id).
 
 ## Message details
 
@@ -23,7 +23,7 @@ Touchscreen user interface computer message: alert matrix1. This page documents 
 | Transmitter | UI |
 | Frame length | 8 bytes |
 | Cycle time | 1000 ms |
-| Signals | 63 |
+| Signals | 64 |
 
 ## Signals of UI_alertMatrix1
 
@@ -55,6 +55,7 @@ Tesla Model 3 / Model Y (union) CAN bus signals in `UI_alertMatrix1`: start bit 
 | `UI_a022_ApeFusesEtc` | Touchscreen user interface computer: a022 ape fuses etc | 21\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
 | `UI_a023_CellInternetCheckFailed` | Touchscreen user interface computer: a023 cell internet check failed | 22\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
 | `UI_a024_WifiInternetCheckFailed` | Touchscreen user interface computer: a024 wifi internet check failed | 23\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
+| `UI_a025_WifiOnlineCheckFailed` | Touchscreen user interface computer: a025 wifi online check failed | 24\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
 | `UI_a026_ModemResetLoopDetected` | Touchscreen user interface computer: a026 modem reset loop detected | 25\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
 | `UI_a027_AutoSteerMIA` | Touchscreen user interface computer: a027 auto steer MIA | 26\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
 | `UI_a028_FrontTrunkPopupClosed` | Touchscreen user interface computer: a028 front trunk popup closed | 27\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |

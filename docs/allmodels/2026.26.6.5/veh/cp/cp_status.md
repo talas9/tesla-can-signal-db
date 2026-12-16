@@ -1,12 +1,12 @@
 ---
 layout: default
 title: "CP_status (0x25D) — Charge port controller, Tesla Model 3 / Model Y (union) 2026.26.6.5 VEH CAN"
-description: "Charge port controller message: status. Tesla Model 3 / Model Y (union) CAN bus message CP_status (0x25D) of Charge port controller, firmware 2026.26.6.5, 26 signals (CP_type, CP_insertEnableLine, CP_latchState, CP_permanentPowerRequest and 22 more). Bit layout, scaling, units and value tables."
+description: "Charge port controller message: status. Tesla Model 3 / Model Y (union) CAN bus message CP_status (0x25D) of Charge port controller, firmware 2026.26.6.5, 27 signals (CP_type, CP_insertEnableLine, CP_latchState, CP_permanentPowerRequest and 23 more). Bit layout, scaling, units and value tables."
 ---
 
 # CP_status (0x25D) — Charge port controller, Tesla Model 3 / Model Y (union) 2026.26.6.5 VEH CAN
 
-Charge port controller message: status; frame length observed on a vehicle bus. This page documents the 26 signals of CP_status as defined for Tesla Model 3 / Model Y (union) firmware 2026.26.6.5 on the VEH bus.
+Charge port controller message: status; frame length observed on a vehicle bus. This page documents the 27 signals of CP_status as defined for Tesla Model 3 / Model Y (union) firmware 2026.26.6.5 on the VEH bus.
 
 ## Message details
 
@@ -23,7 +23,7 @@ Charge port controller message: status; frame length observed on a vehicle bus. 
 | Transmitter | CP |
 | Frame length | 8 bytes |
 | Cycle time | 100 ms |
-| Signals | 26 |
+| Signals | 27 |
 
 ## Signals of CP_status
 
@@ -57,6 +57,7 @@ Tesla Model 3 / Model Y (union) CAN bus signals in `CP_status`: start bit and le
 | `CP_faultLineV` | Charge port controller: fault line v | 48\|10 | little-endian | unsigned | 0.00455057667568 | 0 | V | 0 to 4.65523993922 |  | validated |
 | `CP_faultLineSetByCP` | Reports that the Charge Port (CP) triggered the hardware fault line. | 58\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | validated |
 | `CP_AuthManagerState` | Charge port controller: auth manager state | 59\|4 | little-endian | unsigned | 1 | 0 |  | 0 to 15 | 0 = `CP_AUTH_MANAGER_STATUS_INIT`<br>1 = `CP_AUTH_MANAGER_STATUS_IDLE`<br>2 = `CP_AUTH_MANAGER_STATUS_WAITING_FOR_CERTIFICATE`<br>3 = `CP_AUTH_MANAGER_STATUS_VERIFYING_CERTIFICATE`<br>4 = `CP_AUTH_MANAGER_STATUS_WAITING_FOR_CHALLENGE`<br>5 = `CP_AUTH_MANAGER_STATUS_WAITING_FOR_SIGNATURE`<br>6 = `CP_AUTH_MANAGER_STATUS_VERIFYING_SIGNATURE`<br>7 = `CP_AUTH_MANAGER_STATUS_SUCCESS`<br>8 = `CP_AUTH_MANAGER_STATUS_ERROR` | validated |
+| `CP_coverClosed` | Charge port controller: cover closed | 63\|1 | little-endian | unsigned | 1 | 0 |  | 0 to 1 |  | layout-only |
 
 ## Download the DBC file
 

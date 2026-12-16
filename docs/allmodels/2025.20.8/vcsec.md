@@ -1,18 +1,19 @@
 ---
 layout: default
 title: "Vehicle security controller (VCSEC) CAN messages and signals — Tesla Model 3 / Model Y (union) 2025.20.8"
-description: "Tesla Model 3 / Model Y (union) VCSEC CAN bus messages and signals of the Vehicle security controller (VCSEC) for firmware 2025.20.8: 20 messages, 1503 signals with bit layout, scaling and value tables."
+description: "Tesla Model 3 / Model Y (union) VCSEC CAN bus messages and signals of the Vehicle security controller (VCSEC) for firmware 2025.20.8: 21 messages, 1504 signals with bit layout, scaling and value tables."
 ---
 
 # Vehicle security controller (VCSEC) CAN messages and signals — Tesla Model 3 / Model Y (union) 2025.20.8
 
-All 20 messages of the Vehicle security controller (VCSEC) documented for Tesla Model 3 / Model Y (union) firmware 2025.20.8, across the buses that carry them.
+All 21 messages of the Vehicle security controller (VCSEC) documented for Tesla Model 3 / Model Y (union) firmware 2025.20.8, across the buses that carry them.
 
 API name / codename: `AllModels`. Combined Model3/ModelY dataset; ETH includes messages without known CAN routes, not every Tesla model or variant.
 
 | Message | Bus | Id | Length | Cycle | Signals |
 |---|---|---|---:|---:|---:|
 | [`VCSEC_authentication`](veh/vcsec/vcsec_authentication.md) | VEH | 0x339 | 8 | 100 ms | 30 |
+| [`VCSEC_authenticationWithMac`](veh/vcsec/vcsec_authenticationwithmac.md) | VEH | 0x4B7 | 8 |  | 1 |
 | [`VCSEC_BLEEndpointInfo`](veh/vcsec/vcsec_bleendpointinfo.md) | VEH | 0x3C9 | 8 | 1000 ms | 93 |
 | [`VCSEC_ChildSeatStatus`](veh/vcsec/vcsec_childseatstatus.md) | VEH | 0x25F | 8 | 500 ms | 21 |
 | [`VCSEC_DeviceStatus`](veh/vcsec/vcsec_devicestatus.md) | VEH | 0x359 | 8 | 100 ms | 341 |

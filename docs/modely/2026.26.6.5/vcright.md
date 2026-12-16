@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Right body controller (VCRIGHT) CAN messages and signals — Tesla Model Y 2026.26.6.5"
-description: "Tesla Model Y VCRIGHT CAN bus messages and signals of the Right body controller (VCRIGHT) for firmware 2026.26.6.5: 31 messages, 2644 signals with bit layout, scaling and value tables."
+description: "Tesla Model Y VCRIGHT CAN bus messages and signals of the Right body controller (VCRIGHT) for firmware 2026.26.6.5: 31 messages, 2645 signals with bit layout, scaling and value tables."
 ---
 
 # Right body controller (VCRIGHT) CAN messages and signals — Tesla Model Y 2026.26.6.5
@@ -34,7 +34,7 @@ API name / codename: `ModelY`. ModelY gateway-map export; ETH includes messages 
 | [`VCRIGHT_seatStatus`](veh/vcright/vcright_seatstatus.md) | VEH | 0x4E3 | 8 | 100 ms | 60 |
 | [`VCRIGHT_seatStatus2`](veh/vcright/vcright_seatstatus2.md) | VEH | 0x2E3 | 7 | 200 ms | 61 |
 | [`VCRIGHT_status`](veh/vcright/vcright_status.md) | VEH | 0x343 | 8 | 100 ms | 11 |
-| [`VCRIGHT_switchStatus`](veh/vcright/vcright_switchstatus.md) | VEH | 0x3C3 | 8 | 100 ms | 42 |
+| [`VCRIGHT_switchStatus`](veh/vcright/vcright_switchstatus.md) | VEH | 0x3C3 | 8 | 100 ms | 43 |
 | [`VCRIGHT_thsStatus`](veh/vcright/vcright_thsstatus.md) | VEH | 0x383 | 8 | 100 ms | 11 |
 | [`VCRIGHT_udsResponse`](veh/vcright/vcright_udsresponse.md) | VEH | 0x609 | 8 |  | 2 |
 | [`VCRIGHT_vehNm`](veh/vcright/vcright_vehnm.md) | VEH | 0x423 | 7 | 100 ms | 7 |

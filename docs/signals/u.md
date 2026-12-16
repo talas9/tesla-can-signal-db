@@ -6,9 +6,9 @@ description: "Tesla Model 3 and Model Y CAN bus signals beginning with U: pages 
 
 # Tesla CAN signals starting with U
 
-3170 signals, split over 7 pages.
+3171 signals, split over 7 pages.
 
-- [UDS_bmsRequestData to UI_applyDCASBehaviorLegacy](u-1.md) (490 signals)
+- [UDS_bmsRequestData to UI_applyDCASBehaviorLegacy](u-1.md) (491 signals)
 - [UI_applyEceR79 to UI_hvacUseModeledDuctTemp](u-2.md) (426 signals)
 - [UI_idlePowerConsumption to UI_ussThresholdX5](u-3.md) (409 signals)
 - [UI_ussThresholdX6 to UIS_releasenotesMemUsage](u-4.md) (500 signals)

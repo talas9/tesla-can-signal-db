@@ -1,12 +1,12 @@
 ---
 layout: default
 title: "Front body controller (VCFRONT) CAN messages and signals — Tesla Model 3 / Model Y (union) 2025.20.8"
-description: "Tesla Model 3 / Model Y (union) VCFRONT CAN bus messages and signals of the Front body controller (VCFRONT) for firmware 2025.20.8: 25 messages, 3491 signals with bit layout, scaling and value tables."
+description: "Tesla Model 3 / Model Y (union) VCFRONT CAN bus messages and signals of the Front body controller (VCFRONT) for firmware 2025.20.8: 26 messages, 3492 signals with bit layout, scaling and value tables."
 ---
 
 # Front body controller (VCFRONT) CAN messages and signals — Tesla Model 3 / Model Y (union) 2025.20.8
 
-All 25 messages of the Front body controller (VCFRONT) documented for Tesla Model 3 / Model Y (union) firmware 2025.20.8, across the buses that carry them.
+All 26 messages of the Front body controller (VCFRONT) documented for Tesla Model 3 / Model Y (union) firmware 2025.20.8, across the buses that carry them.
 
 API name / codename: `AllModels`. Combined Model3/ModelY dataset; ETH includes messages without known CAN routes, not every Tesla model or variant.
 
@@ -21,6 +21,7 @@ API name / codename: `AllModels`. Combined Model3/ModelY dataset; ETH includes m
 | [`VCFRONT_parkedEnergyLoss`](veh/vcfront/vcfront_parkedenergyloss.md) | VEH | 0x3BD | 8 | 1000 ms | 17 |
 | [`VCFRONT_sensors`](veh/vcfront/vcfront_sensors.md) | VEH | 0x321 | 8 | 1000 ms | 11 |
 | [`VCFRONT_systemStatus`](veh/vcfront/vcfront_systemstatus.md) | VEH | 0x545 | 8 | 33 ms | 34 |
+| [`VCFRONT_LVPowerStateParty`](party/vcfront/vcfront_lvpowerstateparty.md) | PARTY | 0x3E1 | 8 |  | 1 |
 | [`VCFRONT_partyDebug`](party/vcfront/vcfront_partydebug.md) | PARTY | 0x104 | 7 | 100 ms | 18 |
 | [`VCFRONT_12VBatteryStatus`](eth/vcfront/vcfront_12vbatterystatus.md) | ETH | 0x261 | 8 | 16 ms | 45 |
 | [`VCFRONT_alertLog`](eth/vcfront/vcfront_alertlog.md) | ETH | 0x534 | 8 |  | 2145 |
